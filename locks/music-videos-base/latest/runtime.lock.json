@@ -823,22 +823,22 @@
       },
       {
         "name": "libsrt1.5",
-        "url": "https://packages.wolfi.dev/os/x86_64/libsrt1.5-1.5.7-r6.apk",
-        "version": "1.5.7-r6",
+        "url": "https://packages.wolfi.dev/os/x86_64/libsrt1.5-1.5.7-r7.apk",
+        "version": "1.5.7-r7",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-12901",
-          "checksum": "sha1-sRM3WTaImlU7h7OsH8Db8X8rmxQ="
+          "range": "bytes=0-14238",
+          "checksum": "sha1-bHaup0xT1qkGgEC6XxB9wM9umFM="
         },
         "data": {
-          "range": "bytes=12902-514747",
-          "checksum": "sha256-nCMlfOGczP7zZRcR6wxsHfFcK3RNUVyA4QflnFQlQ7o="
+          "range": "bytes=14239-516046",
+          "checksum": "sha256-+XwyeSSDItA+gw7SpGOZEs+4nDW4bW9hZfSf1We+RN8="
         },
-        "checksum": "Q1sRM3WTaImlU7h7OsH8Db8X8rmxQ="
+        "checksum": "Q1bHaup0xT1qkGgEC6XxB9wM9umFM="
       },
       {
         "name": "libssh",
@@ -899,22 +899,22 @@
       },
       {
         "name": "libxml2-16",
-        "url": "https://packages.wolfi.dev/os/x86_64/libxml2-16-2.15.4-r5.apk",
-        "version": "2.15.4-r5",
+        "url": "https://packages.wolfi.dev/os/x86_64/libxml2-16-2.15.4-r6.apk",
+        "version": "2.15.4-r6",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18160",
-          "checksum": "sha1-X8KmLmaSlHRVgYmWjnHQoT6ZSjU="
+          "range": "bytes=0-18441",
+          "checksum": "sha1-Aty6Ss9PsnRlKxOdP5fDZxD8zmU="
         },
         "data": {
-          "range": "bytes=18161-716887",
-          "checksum": "sha256-/QJsjFDTpj8zDKINH8Ur//SkJ6Q8bHVX7QZxxi7nMNY="
+          "range": "bytes=18442-717119",
+          "checksum": "sha256-vwwnn/7a+7hYyGRfkU+FuVHYeBAVwll1xY4stStjwAo="
         },
-        "checksum": "Q1X8KmLmaSlHRVgYmWjnHQoT6ZSjU="
+        "checksum": "Q1Aty6Ss9PsnRlKxOdP5fDZxD8zmU="
       },
       {
         "name": "ffmpeg-9.1-libavformat63",
@@ -2609,22 +2609,22 @@
       },
       {
         "name": "libsrt1.5",
-        "url": "https://packages.wolfi.dev/os/aarch64/libsrt1.5-1.5.7-r6.apk",
-        "version": "1.5.7-r6",
+        "url": "https://packages.wolfi.dev/os/aarch64/libsrt1.5-1.5.7-r7.apk",
+        "version": "1.5.7-r7",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-12942",
-          "checksum": "sha1-ycK1TkxA/BUwj9hQPr6CcUb0JtU="
+          "range": "bytes=0-14276",
+          "checksum": "sha1-reXEEIW04Rc/jl8Y4e3PtKT/U0k="
         },
         "data": {
-          "range": "bytes=12943-471931",
-          "checksum": "sha256-Fhg5sxF9T4WsXuif2YnYahDwYQQ16dJjDpTWSXSTTQw="
+          "range": "bytes=14277-473248",
+          "checksum": "sha256-Ct925wKErzfxMZ4l/gTtvYcv0Ww5nTiyZU9778IUNqI="
         },
-        "checksum": "Q1ycK1TkxA/BUwj9hQPr6CcUb0JtU="
+        "checksum": "Q1reXEEIW04Rc/jl8Y4e3PtKT/U0k="
       },
       {
         "name": "libssh",
@@ -2685,22 +2685,22 @@
       },
       {
         "name": "libxml2-16",
-        "url": "https://packages.wolfi.dev/os/aarch64/libxml2-16-2.15.4-r5.apk",
-        "version": "2.15.4-r5",
+        "url": "https://packages.wolfi.dev/os/aarch64/libxml2-16-2.15.4-r6.apk",
+        "version": "2.15.4-r6",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18207",
-          "checksum": "sha1-2sjddZIUNThLi9hIx5lhKsqkSDY="
+          "range": "bytes=0-18486",
+          "checksum": "sha1-kCgZJrT1jOqbIcMDTF/tjyXu1cA="
         },
         "data": {
-          "range": "bytes=18208-676662",
-          "checksum": "sha256-KK1spESGViEQ2OIlohQnMMjvMyHEjTCIBC6ggrLQgj4="
+          "range": "bytes=18487-676897",
+          "checksum": "sha256-NwhQ2XjofcoSHCSB/WMsThWZOTJKsFbn0GDMzxUT8Ak="
         },
-        "checksum": "Q12sjddZIUNThLi9hIx5lhKsqkSDY="
+        "checksum": "Q1kCgZJrT1jOqbIcMDTF/tjyXu1cA="
       },
       {
         "name": "ffmpeg-9.1-libavformat63",
