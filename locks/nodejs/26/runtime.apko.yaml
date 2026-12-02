@@ -7,7 +7,7 @@ contents:
   - wolfi-baselayout
   - ca-certificates-bundle
   - tzdata
-  - nodejs-26=26.13.1-r1
+  - nodejs-26=26.14.0-r0
 accounts:
   groups:
   - groupname: nonroot

@@ -94,7 +94,7 @@
       "image": "ci-tools",
       "name": "latest",
       "package": "curl",
-      "version": "8.23.0-r4"
+      "version": "8.23.0-r5"
     },
     {
       "image": "valkey",
@@ -130,7 +130,7 @@
       "image": "nodejs",
       "name": "26",
       "package": "nodejs-26",
-      "version": "26.13.1-r1"
+      "version": "26.14.0-r0"
     },
     {
       "image": "music-videos-base",
@@ -154,7 +154,7 @@
       "image": "n8n-base",
       "name": "latest",
       "package": "nodejs-26",
-      "version": "26.13.1-r1"
+      "version": "26.14.0-r0"
     },
     {
       "image": "roon-base",
