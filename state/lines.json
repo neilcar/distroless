@@ -4,7 +4,7 @@
       "image": "static",
       "name": "latest",
       "package": "ca-certificates-bundle",
-      "version": "20261020-r1"
+      "version": "20261118-r0"
     },
     {
       "image": "python",
@@ -106,7 +106,7 @@
       "image": "rust",
       "name": "latest",
       "package": "rust-1.100",
-      "version": "1.100.1-r0"
+      "version": "1.100.1-r1"
     },
     {
       "image": "cc",
@@ -148,7 +148,7 @@
       "image": "runner-base",
       "name": "latest",
       "package": "git",
-      "version": "2.56.1-r3"
+      "version": "2.56.1-r4"
     },
     {
       "image": "n8n-base",
