@@ -465,25 +465,6 @@
         "checksum": "Q12mUa3sqq8ZqX2E/lvuhYBSSBoUU="
       },
       {
-        "name": "json-c",
-        "url": "https://packages.wolfi.dev/os/x86_64/json-c-0.19-r3.apk",
-        "version": "0.19-r3",
-        "architecture": "x86_64",
-        "signature": {
-          "range": "",
-          "checksum": ""
-        },
-        "control": {
-          "range": "bytes=0-16449",
-          "checksum": "sha1-NUb1xEbQYEuVW891NlTXyvla5XE="
-        },
-        "data": {
-          "range": "bytes=16450-59737",
-          "checksum": "sha256-kal5LcQk3eIS6bcUqNcAlt3LM44sxV/CcfSjEqueKqM="
-        },
-        "checksum": "Q1NUb1xEbQYEuVW891NlTXyvla5XE="
-      },
-      {
         "name": "libuv",
         "url": "https://packages.wolfi.dev/os/x86_64/libuv-1.53.0-r1.apk",
         "version": "1.53.0-r1",
@@ -501,6 +482,25 @@
           "checksum": "sha256-ihBdbq8HZW75MrGDStB4ajdoUmVxmF5dJnBCUUHHrLI="
         },
         "checksum": "Q1uFC1+FQX+MCUsuYCxpe6HgJRWHw="
+      },
+      {
+        "name": "json-c",
+        "url": "https://packages.wolfi.dev/os/x86_64/json-c-0.19-r4.apk",
+        "version": "0.19-r4",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "",
+          "checksum": ""
+        },
+        "control": {
+          "range": "bytes=0-20058",
+          "checksum": "sha1-qxSm9DiTSPMV9P3dODWcE4Rfw6s="
+        },
+        "data": {
+          "range": "bytes=20059-63419",
+          "checksum": "sha256-vBufLmz27mcmsCGoTtKBEZcztyztFXyZ77FsNimfWZs="
+        },
+        "checksum": "Q1qxSm9DiTSPMV9P3dODWcE4Rfw6s="
       },
       {
         "name": "liburcu",
@@ -2612,25 +2612,6 @@
         "checksum": "Q1VgXjuxwQyaRQTZQ932mTSnwzu2c="
       },
       {
-        "name": "json-c",
-        "url": "https://packages.wolfi.dev/os/aarch64/json-c-0.19-r3.apk",
-        "version": "0.19-r3",
-        "architecture": "aarch64",
-        "signature": {
-          "range": "",
-          "checksum": ""
-        },
-        "control": {
-          "range": "bytes=0-16478",
-          "checksum": "sha1-cGsFSWM/8cRewGASFJIGo6DPiRo="
-        },
-        "data": {
-          "range": "bytes=16479-59139",
-          "checksum": "sha256-IB3mTJfnRH+wbuo6PQV+O5Mrv5mGKooJBjE6yEmsitg="
-        },
-        "checksum": "Q1cGsFSWM/8cRewGASFJIGo6DPiRo="
-      },
-      {
         "name": "libuv",
         "url": "https://packages.wolfi.dev/os/aarch64/libuv-1.53.0-r1.apk",
         "version": "1.53.0-r1",
@@ -2648,6 +2629,25 @@
           "checksum": "sha256-4hB7osa62VEB1MnSo/IKZYC7PWla5Od7fPCvwCG/PkE="
         },
         "checksum": "Q1Lo8Qvw4+MO8P9ueg57a4Y8/Cx3c="
+      },
+      {
+        "name": "json-c",
+        "url": "https://packages.wolfi.dev/os/aarch64/json-c-0.19-r4.apk",
+        "version": "0.19-r4",
+        "architecture": "aarch64",
+        "signature": {
+          "range": "",
+          "checksum": ""
+        },
+        "control": {
+          "range": "bytes=0-20095",
+          "checksum": "sha1-sp6TnR0SzQFxqo4oNL1RCFflGfA="
+        },
+        "data": {
+          "range": "bytes=20096-62783",
+          "checksum": "sha256-YuJzne9D5aNfCpxxGuKb/02ZBbXSXX0KVPf80yDnzIU="
+        },
+        "checksum": "Q1sp6TnR0SzQFxqo4oNL1RCFflGfA="
       },
       {
         "name": "liburcu",

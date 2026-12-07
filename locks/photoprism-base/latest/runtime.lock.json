@@ -1583,22 +1583,22 @@
       },
       {
         "name": "exiftool",
-        "url": "https://packages.wolfi.dev/os/x86_64/exiftool-13.65-r0.apk",
-        "version": "13.65-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/exiftool-13.66-r0.apk",
+        "version": "13.66-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16738",
-          "checksum": "sha1-B90rp+TJmv80iODGsjMrCRVaW3U="
+          "range": "bytes=0-16733",
+          "checksum": "sha1-vWLwR7yE9h6iYTFeCjLnxreBd9k="
         },
         "data": {
-          "range": "bytes=16739-6049105",
-          "checksum": "sha256-MruRjLDCClqi1Jq2tBtaz2o62fiXny7vRWNTdyqsQNw="
+          "range": "bytes=16734-6053668",
+          "checksum": "sha256-w3dPyRY2XuqhKoayA7Kh2d9++vJsoH72yyUvR+BKhew="
         },
-        "checksum": "Q1B90rp+TJmv80iODGsjMrCRVaW3U="
+        "checksum": "Q1vWLwR7yE9h6iYTFeCjLnxreBd9k="
       },
       {
         "name": "ffmpeg-9.1-libavutil61",
@@ -2153,22 +2153,22 @@
       },
       {
         "name": "imagemagick-7",
-        "url": "https://packages.wolfi.dev/os/x86_64/imagemagick-7-7.1.2.36-r0.apk",
-        "version": "7.1.2.36-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/imagemagick-7-7.1.2.37-r0.apk",
+        "version": "7.1.2.37-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-20631",
-          "checksum": "sha1-DqQ9ldv20VFsn8UzdYiyyOLX0u0="
+          "range": "bytes=0-23675",
+          "checksum": "sha1-HlU9p+CrEpdePfPXDNNdJVYZ/go="
         },
         "data": {
-          "range": "bytes=20632-3325440",
-          "checksum": "sha256-8naaOYt3Ola+Eyzs6SFDkLRf5eocnrdEe05Wd9F5FOk="
+          "range": "bytes=23676-3435610",
+          "checksum": "sha256-+ToFTSgKcCxp4Bmp2hGcZMlaoFdxnnh41G5p1iiWwyU="
         },
-        "checksum": "Q1DqQ9ldv20VFsn8UzdYiyyOLX0u0="
+        "checksum": "Q1HlU9p+CrEpdePfPXDNNdJVYZ/go="
       },
       {
         "name": "libcom_err",
@@ -4262,22 +4262,22 @@
       },
       {
         "name": "exiftool",
-        "url": "https://packages.wolfi.dev/os/aarch64/exiftool-13.65-r0.apk",
-        "version": "13.65-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/exiftool-13.66-r0.apk",
+        "version": "13.66-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16768",
-          "checksum": "sha1-PdlpddHFuEt5cYqoVJ7GhXyZqQU="
+          "range": "bytes=0-16769",
+          "checksum": "sha1-c+j2nbhCbIU/JVIEOAcIy6Bb1PU="
         },
         "data": {
-          "range": "bytes=16769-6049130",
-          "checksum": "sha256-7QPt6txZDDvMN0FdnPThWY82uGK21sar6rpv+clgXOc="
+          "range": "bytes=16770-6053701",
+          "checksum": "sha256-S/Z/xWB411jScv0u4fshxu4PV05e6Fqov7AEz0NsHbU="
         },
-        "checksum": "Q1PdlpddHFuEt5cYqoVJ7GhXyZqQU="
+        "checksum": "Q1c+j2nbhCbIU/JVIEOAcIy6Bb1PU="
       },
       {
         "name": "ffmpeg-9.1-libavutil61",
@@ -4832,22 +4832,22 @@
       },
       {
         "name": "imagemagick-7",
-        "url": "https://packages.wolfi.dev/os/aarch64/imagemagick-7-7.1.2.36-r0.apk",
-        "version": "7.1.2.36-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/imagemagick-7-7.1.2.37-r0.apk",
+        "version": "7.1.2.37-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-20666",
-          "checksum": "sha1-PnbHaMLmhh3Pg6toFF2HnAS49WM="
+          "range": "bytes=0-23712",
+          "checksum": "sha1-QBSlZ9303t6TOOzt9mS2IzxW0SQ="
         },
         "data": {
-          "range": "bytes=20667-2981872",
-          "checksum": "sha256-kZ/5aNOKxJopSoxiHbeAJ0mUcocwGczRdaXLDFAoJ3M="
+          "range": "bytes=23713-3065825",
+          "checksum": "sha256-xMgHZSlsfawd4Ad8kZK5Zywy0RUQIov+TL8wn1kjeqc="
         },
-        "checksum": "Q1PnbHaMLmhh3Pg6toFF2HnAS49WM="
+        "checksum": "Q1QBSlZ9303t6TOOzt9mS2IzxW0SQ="
       },
       {
         "name": "libcom_err",

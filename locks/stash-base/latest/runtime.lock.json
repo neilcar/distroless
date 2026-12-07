@@ -1526,22 +1526,22 @@
       },
       {
         "name": "exiftool",
-        "url": "https://packages.wolfi.dev/os/x86_64/exiftool-13.65-r0.apk",
-        "version": "13.65-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/exiftool-13.66-r0.apk",
+        "version": "13.66-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16738",
-          "checksum": "sha1-B90rp+TJmv80iODGsjMrCRVaW3U="
+          "range": "bytes=0-16733",
+          "checksum": "sha1-vWLwR7yE9h6iYTFeCjLnxreBd9k="
         },
         "data": {
-          "range": "bytes=16739-6049105",
-          "checksum": "sha256-MruRjLDCClqi1Jq2tBtaz2o62fiXny7vRWNTdyqsQNw="
+          "range": "bytes=16734-6053668",
+          "checksum": "sha256-w3dPyRY2XuqhKoayA7Kh2d9++vJsoH72yyUvR+BKhew="
         },
-        "checksum": "Q1B90rp+TJmv80iODGsjMrCRVaW3U="
+        "checksum": "Q1vWLwR7yE9h6iYTFeCjLnxreBd9k="
       },
       {
         "name": "ffmpeg-9.1-libavutil61",
@@ -2476,22 +2476,22 @@
       },
       {
         "name": "py3.12-regex",
-        "url": "https://packages.wolfi.dev/os/x86_64/py3.12-regex-2026.12.2-r0.apk",
-        "version": "2026.12.2-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/py3.12-regex-2026.12.6-r0.apk",
+        "version": "2026.12.6-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-17797",
-          "checksum": "sha1-dcNo/kix/TfMxxttf1ugcGE0rJo="
+          "range": "bytes=0-17787",
+          "checksum": "sha1-jysYaS0kVfqO/n2B0PkXyoJrwkM="
         },
         "data": {
-          "range": "bytes=17798-582129",
-          "checksum": "sha256-5qNKnXucM9Ri1CkfMEb799oic7ps2VE6nsbKIhacImI="
+          "range": "bytes=17788-583544",
+          "checksum": "sha256-SWTtz2eNseAKJx1diSXhiYr3dwMwu/3ezCV1PDQBLv0="
         },
-        "checksum": "Q1dcNo/kix/TfMxxttf1ugcGE0rJo="
+        "checksum": "Q1jysYaS0kVfqO/n2B0PkXyoJrwkM="
       },
       {
         "name": "py3.12-urllib3",
@@ -4148,22 +4148,22 @@
       },
       {
         "name": "exiftool",
-        "url": "https://packages.wolfi.dev/os/aarch64/exiftool-13.65-r0.apk",
-        "version": "13.65-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/exiftool-13.66-r0.apk",
+        "version": "13.66-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16768",
-          "checksum": "sha1-PdlpddHFuEt5cYqoVJ7GhXyZqQU="
+          "range": "bytes=0-16769",
+          "checksum": "sha1-c+j2nbhCbIU/JVIEOAcIy6Bb1PU="
         },
         "data": {
-          "range": "bytes=16769-6049130",
-          "checksum": "sha256-7QPt6txZDDvMN0FdnPThWY82uGK21sar6rpv+clgXOc="
+          "range": "bytes=16770-6053701",
+          "checksum": "sha256-S/Z/xWB411jScv0u4fshxu4PV05e6Fqov7AEz0NsHbU="
         },
-        "checksum": "Q1PdlpddHFuEt5cYqoVJ7GhXyZqQU="
+        "checksum": "Q1c+j2nbhCbIU/JVIEOAcIy6Bb1PU="
       },
       {
         "name": "ffmpeg-9.1-libavutil61",
@@ -5098,22 +5098,22 @@
       },
       {
         "name": "py3.12-regex",
-        "url": "https://packages.wolfi.dev/os/aarch64/py3.12-regex-2026.12.2-r0.apk",
-        "version": "2026.12.2-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/py3.12-regex-2026.12.6-r0.apk",
+        "version": "2026.12.6-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-17848",
-          "checksum": "sha1-5gw27rxRwaxR2d+3/srZxyhz8uk="
+          "range": "bytes=0-17838",
+          "checksum": "sha1-NMmDRcg0J+vLBFVqfzNITxtC8q8="
         },
         "data": {
-          "range": "bytes=17849-575662",
-          "checksum": "sha256-enC0wNOIQw/MsPafvKoTfgkcu+WhfeflxqhXshSZyz4="
+          "range": "bytes=17839-576963",
+          "checksum": "sha256-LVVAzJfv8iz94i60YQzTLbTTOPs/cy6BJt4uppHrxak="
         },
-        "checksum": "Q15gw27rxRwaxR2d+3/srZxyhz8uk="
+        "checksum": "Q1NMmDRcg0J+vLBFVqfzNITxtC8q8="
       },
       {
         "name": "py3.12-urllib3",

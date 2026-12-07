@@ -2058,22 +2058,22 @@
       },
       {
         "name": "imagemagick-7",
-        "url": "https://packages.wolfi.dev/os/x86_64/imagemagick-7-7.1.2.36-r0.apk",
-        "version": "7.1.2.36-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/imagemagick-7-7.1.2.37-r0.apk",
+        "version": "7.1.2.37-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-20631",
-          "checksum": "sha1-DqQ9ldv20VFsn8UzdYiyyOLX0u0="
+          "range": "bytes=0-23675",
+          "checksum": "sha1-HlU9p+CrEpdePfPXDNNdJVYZ/go="
         },
         "data": {
-          "range": "bytes=20632-3325440",
-          "checksum": "sha256-8naaOYt3Ola+Eyzs6SFDkLRf5eocnrdEe05Wd9F5FOk="
+          "range": "bytes=23676-3435610",
+          "checksum": "sha256-+ToFTSgKcCxp4Bmp2hGcZMlaoFdxnnh41G5p1iiWwyU="
         },
-        "checksum": "Q1DqQ9ldv20VFsn8UzdYiyyOLX0u0="
+        "checksum": "Q1HlU9p+CrEpdePfPXDNNdJVYZ/go="
       },
       {
         "name": "mpdecimal",
@@ -4357,22 +4357,22 @@
       },
       {
         "name": "imagemagick-7",
-        "url": "https://packages.wolfi.dev/os/aarch64/imagemagick-7-7.1.2.36-r0.apk",
-        "version": "7.1.2.36-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/imagemagick-7-7.1.2.37-r0.apk",
+        "version": "7.1.2.37-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-20666",
-          "checksum": "sha1-PnbHaMLmhh3Pg6toFF2HnAS49WM="
+          "range": "bytes=0-23712",
+          "checksum": "sha1-QBSlZ9303t6TOOzt9mS2IzxW0SQ="
         },
         "data": {
-          "range": "bytes=20667-2981872",
-          "checksum": "sha256-kZ/5aNOKxJopSoxiHbeAJ0mUcocwGczRdaXLDFAoJ3M="
+          "range": "bytes=23713-3065825",
+          "checksum": "sha256-xMgHZSlsfawd4Ad8kZK5Zywy0RUQIov+TL8wn1kjeqc="
         },
-        "checksum": "Q1PnbHaMLmhh3Pg6toFF2HnAS49WM="
+        "checksum": "Q1QBSlZ9303t6TOOzt9mS2IzxW0SQ="
       },
       {
         "name": "mpdecimal",
