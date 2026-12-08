@@ -9,7 +9,7 @@ contents:
   - wolfi-baselayout
   - ca-certificates-bundle
   - tzdata
-  - libicu79=79.1-r2
+  - libicu79=79.1-r3
   - libssl3
   - libcrypto3
   - zlib
