@@ -728,22 +728,22 @@
       },
       {
         "name": "openssl-4.0-libcrypto",
-        "url": "https://packages.wolfi.dev/os/x86_64/openssl-4.0-libcrypto-4.0.4-r0.apk",
-        "version": "4.0.4-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/openssl-4.0-libcrypto-4.0.4-r1.apk",
+        "version": "4.0.4-r1",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-38143",
-          "checksum": "sha1-AQ1Av871+Wckmh86XK5imayowws="
+          "range": "bytes=0-38137",
+          "checksum": "sha1-yb+g0LCQBC/CPiZ2V2+RU3Z3FuE="
         },
         "data": {
-          "range": "bytes=38144-2422695",
-          "checksum": "sha256-w2nduSrEPPge3Z6+Zp4EbqFChF+yml3WWOhTiP/ZKIc="
+          "range": "bytes=38138-2422695",
+          "checksum": "sha256-bTQ0CTE5LSNFTuVG8swmjZTyk3+FgSRhkAfMMtfS8ZQ="
         },
-        "checksum": "Q1AQ1Av871+Wckmh86XK5imayowws="
+        "checksum": "Q1yb+g0LCQBC/CPiZ2V2+RU3Z3FuE="
       },
       {
         "name": "libffi",
@@ -1526,22 +1526,22 @@
       },
       {
         "name": "exiftool",
-        "url": "https://packages.wolfi.dev/os/x86_64/exiftool-13.66-r0.apk",
-        "version": "13.66-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/exiftool-13.67-r0.apk",
+        "version": "13.67-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16733",
-          "checksum": "sha1-vWLwR7yE9h6iYTFeCjLnxreBd9k="
+          "range": "bytes=0-16735",
+          "checksum": "sha1-c0HxUYbS5Eln0GYrWh5a9BCHy/0="
         },
         "data": {
-          "range": "bytes=16734-6053668",
-          "checksum": "sha256-w3dPyRY2XuqhKoayA7Kh2d9++vJsoH72yyUvR+BKhew="
+          "range": "bytes=16736-6055200",
+          "checksum": "sha256-mP10tiMkqVjpxkkc3mXUUg3yLSHOYRO6SWEcTUocBrc="
         },
-        "checksum": "Q1vWLwR7yE9h6iYTFeCjLnxreBd9k="
+        "checksum": "Q1c0HxUYbS5Eln0GYrWh5a9BCHy/0="
       },
       {
         "name": "ffmpeg-9.1-libavutil61",
@@ -1677,25 +1677,6 @@
         "checksum": "Q1Y+54GoSA9n+Xt5pagWHoOiwd9Sc="
       },
       {
-        "name": "lame-libs",
-        "url": "https://packages.wolfi.dev/os/x86_64/lame-libs-4.0-r3.apk",
-        "version": "4.0-r3",
-        "architecture": "x86_64",
-        "signature": {
-          "range": "",
-          "checksum": ""
-        },
-        "control": {
-          "range": "bytes=0-6967",
-          "checksum": "sha1-FTAw11Ti/lGEJz8fD4kYkHbB/HM="
-        },
-        "data": {
-          "range": "bytes=6968-200880",
-          "checksum": "sha256-oBlVyfMeAHCVkBVgMEZQD4xmA6DJdQl4lwTadObD3AU="
-        },
-        "checksum": "Q1FTAw11Ti/lGEJz8fD4kYkHbB/HM="
-      },
-      {
         "name": "snappy",
         "url": "https://packages.wolfi.dev/os/x86_64/snappy-1.3.1-r1.apk",
         "version": "1.3.1-r1",
@@ -1713,6 +1694,25 @@
           "checksum": "sha256-MWi0N1LMl2kV/PvFHCjuhboFBZfBpftCdx/gWAQd3Wk="
         },
         "checksum": "Q1/AYepvKNmSzunF3uN1Cs4/XA6Tg="
+      },
+      {
+        "name": "lame-libs",
+        "url": "https://packages.wolfi.dev/os/x86_64/lame-libs-4.1-r0.apk",
+        "version": "4.1-r0",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "",
+          "checksum": ""
+        },
+        "control": {
+          "range": "bytes=0-7926",
+          "checksum": "sha1-Yul+D+poO5jtdRPHFOChVUP1Dgk="
+        },
+        "data": {
+          "range": "bytes=7927-213880",
+          "checksum": "sha256-Yr1TSm8nqKkcy6q4P6G7+IBm/sqVQ4u8oPI1Q1HD1c8="
+        },
+        "checksum": "Q1Yul+D+poO5jtdRPHFOChVUP1Dgk="
       },
       {
         "name": "opus",
@@ -1944,22 +1944,22 @@
       },
       {
         "name": "openssl-4.0-libssl",
-        "url": "https://packages.wolfi.dev/os/x86_64/openssl-4.0-libssl-4.0.4-r0.apk",
-        "version": "4.0.4-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/openssl-4.0-libssl-4.0.4-r1.apk",
+        "version": "4.0.4-r1",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-38119",
-          "checksum": "sha1-VSzyp6rtsXvK7leYY6TH1jLu9js="
+          "range": "bytes=0-38112",
+          "checksum": "sha1-VHpxfh54SyJGqATPsJCoUlFxRWE="
         },
         "data": {
-          "range": "bytes=38120-595234",
-          "checksum": "sha256-Tp6BbgXjWNAiT8p7x2oCRAmRwd/dJjpupHXPzW8m8c0="
+          "range": "bytes=38113-595231",
+          "checksum": "sha256-3iJino2VZkG+wCjcFjeJg33dKpAWDu8LEi0iPEiddWU="
         },
-        "checksum": "Q1VSzyp6rtsXvK7leYY6TH1jLu9js="
+        "checksum": "Q1VHpxfh54SyJGqATPsJCoUlFxRWE="
       },
       {
         "name": "ffmpeg-9.1-libavformat63",
@@ -2476,22 +2476,22 @@
       },
       {
         "name": "py3.12-regex",
-        "url": "https://packages.wolfi.dev/os/x86_64/py3.12-regex-2026.12.6-r0.apk",
-        "version": "2026.12.6-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/py3.12-regex-2026.12.8-r0.apk",
+        "version": "2026.12.8-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-17787",
-          "checksum": "sha1-jysYaS0kVfqO/n2B0PkXyoJrwkM="
+          "range": "bytes=0-17795",
+          "checksum": "sha1-pNh131TELzj818YjJpNJHVM2A5g="
         },
         "data": {
-          "range": "bytes=17788-583544",
-          "checksum": "sha256-SWTtz2eNseAKJx1diSXhiYr3dwMwu/3ezCV1PDQBLv0="
+          "range": "bytes=17796-583961",
+          "checksum": "sha256-mpAPysAiW9THxXPFwdCoC2eDU8oMF7F1nzMZ9fd91dw="
         },
-        "checksum": "Q1jysYaS0kVfqO/n2B0PkXyoJrwkM="
+        "checksum": "Q1pNh131TELzj818YjJpNJHVM2A5g="
       },
       {
         "name": "py3.12-urllib3",
@@ -3350,22 +3350,22 @@
       },
       {
         "name": "openssl-4.0-libcrypto",
-        "url": "https://packages.wolfi.dev/os/aarch64/openssl-4.0-libcrypto-4.0.4-r0.apk",
-        "version": "4.0.4-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/openssl-4.0-libcrypto-4.0.4-r1.apk",
+        "version": "4.0.4-r1",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-38176",
-          "checksum": "sha1-k5kUlKIz/MKmYnCp8H5Z+XHkXto="
+          "range": "bytes=0-38163",
+          "checksum": "sha1-WKE8JiqNDS651GDV+PAJn9y+Ph0="
         },
         "data": {
-          "range": "bytes=38177-2177551",
-          "checksum": "sha256-7Z+pi/R5+04s3cVEGl0CbIil8cchpIE15GKHdLuh8ZY="
+          "range": "bytes=38164-2177535",
+          "checksum": "sha256-IPQc39HdFoupcrr5NxDAAWr01L5EussjF0UxLyMmRFQ="
         },
-        "checksum": "Q1k5kUlKIz/MKmYnCp8H5Z+XHkXto="
+        "checksum": "Q1WKE8JiqNDS651GDV+PAJn9y+Ph0="
       },
       {
         "name": "libffi",
@@ -4148,22 +4148,22 @@
       },
       {
         "name": "exiftool",
-        "url": "https://packages.wolfi.dev/os/aarch64/exiftool-13.66-r0.apk",
-        "version": "13.66-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/exiftool-13.67-r0.apk",
+        "version": "13.67-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16769",
-          "checksum": "sha1-c+j2nbhCbIU/JVIEOAcIy6Bb1PU="
+          "range": "bytes=0-16763",
+          "checksum": "sha1-vaFG1IEskQIj2CvuLuxQoB0/7k0="
         },
         "data": {
-          "range": "bytes=16770-6053701",
-          "checksum": "sha256-S/Z/xWB411jScv0u4fshxu4PV05e6Fqov7AEz0NsHbU="
+          "range": "bytes=16764-6055225",
+          "checksum": "sha256-jJsDJ22hnuUyZmNIzbIaaYrfvkeGtFO+zhhDagSa0w4="
         },
-        "checksum": "Q1c+j2nbhCbIU/JVIEOAcIy6Bb1PU="
+        "checksum": "Q1vaFG1IEskQIj2CvuLuxQoB0/7k0="
       },
       {
         "name": "ffmpeg-9.1-libavutil61",
@@ -4299,25 +4299,6 @@
         "checksum": "Q1/we5L3rS/+UJvQTRLDWVjCqdVW8="
       },
       {
-        "name": "lame-libs",
-        "url": "https://packages.wolfi.dev/os/aarch64/lame-libs-4.0-r3.apk",
-        "version": "4.0-r3",
-        "architecture": "aarch64",
-        "signature": {
-          "range": "",
-          "checksum": ""
-        },
-        "control": {
-          "range": "bytes=0-7011",
-          "checksum": "sha1-9wsQDwf2M53CTdxyfDB6RiN0NFE="
-        },
-        "data": {
-          "range": "bytes=7012-199226",
-          "checksum": "sha256-o4LAQapiH9jwgAwl+bet4b8YNeICaCw33nL3LPTBM7s="
-        },
-        "checksum": "Q19wsQDwf2M53CTdxyfDB6RiN0NFE="
-      },
-      {
         "name": "snappy",
         "url": "https://packages.wolfi.dev/os/aarch64/snappy-1.3.1-r1.apk",
         "version": "1.3.1-r1",
@@ -4335,6 +4316,25 @@
           "checksum": "sha256-66JhiQLW3Is9szAA8dKLlJsQ1Uh3u4CXOIse6mM7rss="
         },
         "checksum": "Q10mA3J+1wXD+NISuGNTj1Mv5b8dk="
+      },
+      {
+        "name": "lame-libs",
+        "url": "https://packages.wolfi.dev/os/aarch64/lame-libs-4.1-r0.apk",
+        "version": "4.1-r0",
+        "architecture": "aarch64",
+        "signature": {
+          "range": "",
+          "checksum": ""
+        },
+        "control": {
+          "range": "bytes=0-7970",
+          "checksum": "sha1-K39nXB7F70k4I1EBAkEf4XW4pko="
+        },
+        "data": {
+          "range": "bytes=7971-202584",
+          "checksum": "sha256-yQGjI7C4MBC5ux7D9SEQnh1l9yJG+kKtTqF85kTWQ14="
+        },
+        "checksum": "Q1K39nXB7F70k4I1EBAkEf4XW4pko="
       },
       {
         "name": "opus",
@@ -4566,22 +4566,22 @@
       },
       {
         "name": "openssl-4.0-libssl",
-        "url": "https://packages.wolfi.dev/os/aarch64/openssl-4.0-libssl-4.0.4-r0.apk",
-        "version": "4.0.4-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/openssl-4.0-libssl-4.0.4-r1.apk",
+        "version": "4.0.4-r1",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-38154",
-          "checksum": "sha1-QImuH1Dsf+DtuKCEDvEXmfQDROQ="
+          "range": "bytes=0-38143",
+          "checksum": "sha1-dqD8v3h4TtyiIwXwRgLoFvmvQ3Y="
         },
         "data": {
-          "range": "bytes=38155-555382",
-          "checksum": "sha256-NCWgKiVzEdKxOXC2E9ixq6mYVqeT5vvqnJTKjhFki64="
+          "range": "bytes=38144-555378",
+          "checksum": "sha256-4geeUOGG73il2vsim+S+ZPBa89mFQX2pWLzUCMy6nDQ="
         },
-        "checksum": "Q1QImuH1Dsf+DtuKCEDvEXmfQDROQ="
+        "checksum": "Q1dqD8v3h4TtyiIwXwRgLoFvmvQ3Y="
       },
       {
         "name": "ffmpeg-9.1-libavformat63",
@@ -5098,22 +5098,22 @@
       },
       {
         "name": "py3.12-regex",
-        "url": "https://packages.wolfi.dev/os/aarch64/py3.12-regex-2026.12.6-r0.apk",
-        "version": "2026.12.6-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/py3.12-regex-2026.12.8-r0.apk",
+        "version": "2026.12.8-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-17838",
-          "checksum": "sha1-NMmDRcg0J+vLBFVqfzNITxtC8q8="
+          "range": "bytes=0-17848",
+          "checksum": "sha1-g9CXQsZHpWAWxjJaUVjCVzBdO60="
         },
         "data": {
-          "range": "bytes=17839-576963",
-          "checksum": "sha256-LVVAzJfv8iz94i60YQzTLbTTOPs/cy6BJt4uppHrxak="
+          "range": "bytes=17849-577282",
+          "checksum": "sha256-ZNFtZiwkaz1VhWEzev6M05ZucKcsl07PGQV6nPjMmdg="
         },
-        "checksum": "Q1NMmDRcg0J+vLBFVqfzNITxtC8q8="
+        "checksum": "Q1g9CXQsZHpWAWxjJaUVjCVzBdO60="
       },
       {
         "name": "py3.12-urllib3",

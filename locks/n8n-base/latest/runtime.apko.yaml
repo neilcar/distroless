@@ -9,7 +9,7 @@ contents:
   - wolfi-baselayout
   - ca-certificates-bundle
   - tzdata
-  - nodejs-26=26.14.0-r0
+  - nodejs-26=26.15.0-r0
   - tini
   - graphicsmagick
   - fontconfig
