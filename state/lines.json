@@ -40,7 +40,7 @@
       "image": "nginx",
       "name": "mainline",
       "package": "nginx-mainline",
-      "version": "1.31.10-r1"
+      "version": "1.31.11-r0"
     },
     {
       "image": "photoprism-base",
