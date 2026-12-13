@@ -613,6 +613,35 @@ images:
       - {path: /var/lib/postgresql/data, type: directory, permissions: 0700, uid: 70, gid: 70}
       - {path: /var/run/postgresql, type: directory, permissions: 02775, uid: 70, gid: 70}
 
+  timescaledb:
+    # PostgreSQL 17 with TimescaleDB (built here in melange/timescaledb-17.yaml, since Wolfi has none), for
+    # lxdk8s's Tracearr database in place of Docker Hub's timescale/timescaledb. The postgres image plus the
+    # extension, versioned by postgresql-17 like it. TimescaleDB must be preloaded: start the server with
+    # `-c shared_preload_libraries=timescaledb` (or set it in postgresql.conf). Same layout and uid/gid 70 as
+    # postgres; initdb needs /bin/sh, so create a new cluster with the dev variant.
+    run_as: "70"
+    lines: [latest]
+    extra_repositories: ["./packages"]
+    extra_keyring: ["./melange.rsa.pub"]
+    accounts:
+      groups: [{groupname: postgres, gid: 70}]
+      users: [{username: postgres, uid: 70, gid: 70, homedir: /var/lib/postgresql}]
+    variants:
+      runtime:
+        packages: ["{package}", "{package}-client", "{package}-contrib", "timescaledb-17", "glibc-locale-en", "tzdata"]
+        entrypoint: "/usr/bin/postgres"
+      dev:
+        packages: ["{package}", "{package}-client", "{package}-contrib", "timescaledb-17", "glibc-locale-en", "tzdata", "busybox"]
+        entrypoint: "/usr/bin/postgres"
+    environment:
+      LANG: en_US.UTF-8
+      PGDATA: /var/lib/postgresql/data/pgdata
+    paths:
+      - {path: /tmp, type: directory, permissions: 01777, uid: 0, gid: 0}
+      - {path: /var/lib/postgresql, type: directory, permissions: 0755, uid: 70, gid: 70}
+      - {path: /var/lib/postgresql/data, type: directory, permissions: 0700, uid: 70, gid: 70}
+      - {path: /var/run/postgresql, type: directory, permissions: 02775, uid: 70, gid: 70}
+
   rust:
     # The Rust toolchain (cargo, rustc, clippy, rustfmt) with gcc for crates that build C
     # (ring), for ollama-orchestrator's CI job container and Dockerfile build stage in place of

@@ -1,0 +1,101 @@
+# TimescaleDB for PostgreSQL 17, for the timescaledb image (Tracearr's database in lxdk8s), since Wolfi has
+# no TimescaleDB package. Built from the release tag (expected-commit pins it) with the Timescale License
+# parts (tsl/: compression, continuous aggregates, which Tracearr needs) and without telemetry: the build
+# leaves the telemetry code out entirely (USE_TELEMETRY=OFF), so nothing can be switched back on at runtime.
+# Installs into postgresql-17's pkglibdir and extension directory; the server loads it through
+# shared_preload_libraries=timescaledb. The Toolkit extension (Rust/pgrx) is not built: Tracearr treats it as
+# optional and uses none of its functions.
+package:
+  name: timescaledb-17
+  version: "2.32.3"
+  epoch: 0
+  description: TimescaleDB time-series extension for PostgreSQL 17
+  copyright:
+    - license: Apache-2.0
+    - license: LicenseRef-Timescale
+      paths:
+        - tsl/*
+  dependencies:
+    runtime:
+      - postgresql-17
+
+environment:
+  contents:
+    repositories:
+      - https://packages.wolfi.dev/os
+    keyring:
+      - https://packages.wolfi.dev/os/wolfi-signing.rsa.pub
+    packages:
+      - build-base
+      - busybox
+      - cmake
+      - glibc-2.44-dev
+      - openssl-dev
+      - postgresql-17-dev
+
+pipeline:
+  - uses: git-checkout
+    with:
+      repository: https://github.com/timescale/timescaledb
+      tag: ${{package.version}}
+      expected-commit: f2bbceb0e54830c7927f1f904e95bb5c15200538
+
+  - name: Configure, build and install
+    runs: |
+      export CC=gcc
+      cmake -S . -B build \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DPG_CONFIG=/usr/bin/pg_config \
+        -DAPACHE_ONLY=OFF \
+        -DUSE_TELEMETRY=OFF \
+        -DSEND_TELEMETRY_DEFAULT=OFF \
+        -DREGRESS_CHECKS=OFF \
+        -DTAP_CHECKS=OFF \
+        -DWARNINGS_AS_ERRORS=OFF \
+        -DLINTER=OFF \
+        -DENABLE_DEBUG_UTILS=OFF \
+        -DGENERATE_DOWNGRADE_SCRIPT=OFF
+      make -C build -j"$(nproc)"
+      make -C build install DESTDIR="${{targets.destdir}}"
+
+  - name: Check the loader, both modules and the extension scripts are installed
+    runs: |
+      pkglib=$(pg_config --pkglibdir) share=$(pg_config --sharedir)
+      d="${{targets.destdir}}"
+      ls "$d$pkglib/timescaledb.so"
+      ls "$d$pkglib/timescaledb-${{package.version}}.so"
+      ls "$d$pkglib/timescaledb-tsl-${{package.version}}.so"
+      grep -F "default_version = '${{package.version}}'" "$d$share/extension/timescaledb.control"
+      ls "$d$share/extension/timescaledb--${{package.version}}.sql"
+
+  - uses: strip
+
+# melange test: a server with the module preloaded creates the extension, a hypertable and a continuous
+# aggregate (Timescale License code), as Tracearr does on its first start.
+test:
+  environment:
+    contents:
+      packages:
+        - busybox
+        - postgresql-17
+        - postgresql-17-client
+        - shadow
+        - sudo-rs
+        - glibc-locales
+  pipeline:
+    - name: Hypertable and continuous aggregate
+      runs: |
+        useradd tsdb
+        sudo -u tsdb initdb -D /tmp/pgdata >/dev/null
+        echo "shared_preload_libraries = 'timescaledb'" >> /tmp/pgdata/postgresql.conf
+        sudo -u tsdb pg_ctl start -w -D /tmp/pgdata -l /tmp/pglog -o "-k /tmp"
+        q() { sudo -u tsdb psql -h /tmp -v ON_ERROR_STOP=1 -tA -c "$1" postgres; }
+        q "CREATE EXTENSION timescaledb" >/dev/null
+        q "SELECT extversion FROM pg_extension WHERE extname = 'timescaledb'" | grep -Fx "${{package.version}}"
+        q "CREATE TABLE plays (t timestamptz NOT NULL, user_id int)" >/dev/null
+        q "SELECT create_hypertable('plays', 't')" >/dev/null
+        q "INSERT INTO plays SELECT now() - i * interval '1 hour', i % 3 FROM generate_series(1, 100) i" >/dev/null
+        q "CREATE MATERIALIZED VIEW daily WITH (timescaledb.continuous) AS SELECT time_bucket('1 day', t) d, count(*) n FROM plays GROUP BY d" >/dev/null
+        q "SELECT sum(n) FROM daily" | grep -Fx 100
+        q "ALTER TABLE plays SET (timescaledb.compress)" >/dev/null
+        sudo -u tsdb pg_ctl stop -D /tmp/pgdata

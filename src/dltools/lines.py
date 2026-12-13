@@ -49,6 +49,8 @@ CI_TOOLS_PACKAGE = "curl"
 VALKEY_PACKAGE = "valkey-9.0"
 # postgres follows the major the lxdk8s clusters were initialized with (a new major needs pg_upgrade).
 POSTGRES_PACKAGE = "postgresql-17"
+# timescaledb is the postgres image plus the local TimescaleDB build, versioned by the same server.
+TIMESCALEDB_PACKAGE = POSTGRES_PACKAGE
 # runner-base (the Wolfi base of neilcar/actions-runner's CI runner) is versioned by git, the tool
 # every job starts with.
 RUNNER_BASE_PACKAGE = "git"
@@ -186,6 +188,12 @@ def postgres_lines(indexes) -> list[Line]:
     """The single `latest` line, headed by postgresql-17's newest released version."""
     v = newest_released_all_arches(indexes, POSTGRES_PACKAGE)
     return [Line("postgres", "latest", POSTGRES_PACKAGE, v)] if v else []
+
+
+def timescaledb_lines(indexes) -> list[Line]:
+    """The single `latest` line, headed by postgresql-17's newest released version (as postgres)."""
+    v = newest_released_all_arches(indexes, TIMESCALEDB_PACKAGE)
+    return [Line("timescaledb", "latest", TIMESCALEDB_PACKAGE, v)] if v else []
 
 
 def runner_base_lines(indexes) -> list[Line]:
@@ -345,7 +353,7 @@ def _order(line: Line) -> tuple:
             "sabnzbd-base": 6, "servarr-base": 7, "beets-base": 8, "debug": 9, "python-ssh": 10, "ci-tools": 11, "valkey": 12,
             "rust": 13, "cc": 14, "flaresolverr-base": 15, "jdownloader-base": 16, "nodejs": 17,
             "music-videos-base": 18, "postgres": 19, "runner-base": 20,
-            "n8n-base": 21, "roon-base": 22}.get(line.image, 23)
+            "n8n-base": 21, "roon-base": 22, "timescaledb": 23}.get(line.image, 24)
     sub = version_key(line.name) if line.image == "python" else list(NGINX_LINES).index(
         line.name
     ) if line.name in NGINX_LINES else 0
@@ -378,7 +386,7 @@ def discover(
         + ci_tools_lines(indexes) + valkey_lines(indexes) + rust_lines(indexes) + cc_lines(indexes)
         + flaresolverr_base_lines(indexes) + jdownloader_base_lines(indexes) + nodejs_lines(indexes)
         + music_videos_base_lines(indexes) + postgres_lines(indexes) + runner_base_lines(indexes) + n8n_base_lines(indexes)
-        + roon_base_lines(indexes)
+        + roon_base_lines(indexes) + timescaledb_lines(indexes)
     )
     present = {(ln.image, ln.name) for ln in lines}
     cycles = {c.get("cycle"): c for c in eol or []}
