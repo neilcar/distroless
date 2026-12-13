@@ -9,7 +9,7 @@
       {
         "name": "./melange.rsa.pub",
         "url": "./melange.rsa.pub",
-        "content": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAvH4XqZdP+KcBHqirZnbB\nbXw/Y0VB8rlKf5w9yKbK13x7p72+ofYqZWi+qlsD8tctxXlF4x52FoDTp16Ha/X8\nBIczq4MhIwonAkdggEIBwVa8bgidcZKJtklwVNpOtKK67At5bBGIfNI3+6KNgkku\nwoSRBBKbJ5eKc6c36vwJC5npv8vZbjbvZapvX+0AUmZuhEJjBAA+9kt/CUtXCaUj\n9TEyvCGK3KbGHopOdM9Ft/OeQyjdIYaRYam10SbO5KAaLNGAnEfzyCeCv/ZNboXM\nvOO8KfeBIjFFRFt4OnAwXz7tCB8dGMHyOEKNdfKi+PfnEPY5lcz6Uygkdv4d3XdP\nsZEkPKLjzzxQFzYEYy1v8BU7ZRaF+5GF2WUgCIEFzJ1ORWTwPmOz9gFT9QAGXt4k\nx0UUNd7c1I2kIY26IQieopTFJvgaAuKI5Qv6xVZ0JXCBrfBAb7AzI9TY5FWqwTui\nCUYgsrRo9TFOjZ0iBS7It7GSLDRy3+cJTjooZ/FAEznYi0Z0L+kSBSPdyHdB49tv\ngc/kmPccv/kDm6QMo5C1IfU15ckNuaDSFnOVP/fWEX5G3ZbnQyeAb61vX21Jur7x\nuC/oPtxhRKL+gPSkasDuO3/rzWiJepMhGQBNkQCJKLgZqRzoUBVT/RNCwbg+NmYC\nvbLV2TCSMSyJB2etgs6zOlECAwEAAQ==\n-----END PUBLIC KEY-----\n"
+        "content": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEArs9gkYlprquvA5D4LgI/\nwTAKrU5xY0ph8MN/UTtMtdJm/UNIhvxiA2F2eeKy/DBQZIys/KJrEv9XR/ZFeSH8\nTp/FAUTcgGJdG77KvZUmtYXht8oTR1Y+DG0ixI13OLgH70MZmD/58Sh4LntreLad\njBQytoMmniqnXLjXFn1HfQamnF8skj011gKIMa0ytiaePz2gNbUsE+F0CVZcSZkU\nZoWd1F52Gurlp9uAD2TvsD/EGlyNAJQxmZwbvWR/zH8WOne6MwpYk4ovswNrL8rp\ni/XEMjR0BL6jMJ8YP0vEZTp/21u4I0AGLej8W+0fCysdA82d9QOkT58a1rIV8Cfu\nMPhX4sCjUAJc90thzFg3qWgmqeFoX/mbogq4NWvjxM9LvWkjjp5LpVayjvRmAFEN\nkprM8qF4b4e5x8kp0mMmvSgV6XKNN+CKz5q/EpI1RrSzVL6r3rrD4rEpZHpcUsfZ\nGTlxFdX6Zxlfq1rTkmV/8hGsSk5inA3/EKyr+hTzgeEla2B5U5e6vQW7FlK2V2gX\nxF0qlaDLo0nRlkilHTRAZGCRyQwInNeRP882OcSJOC/4AIYccojl6T+wFaM7nlV3\nWvbaK/WJ3Vb5RDol2el37Gbzrca6wrdf3lwv7irNh5LNEAWMG0XVBpcmMi3G+B8n\nEsieitIAW6FQHqOQ/UsR3CECAwEAAQ==\n-----END PUBLIC KEY-----\n"
       },
       {
         "name": "packages.wolfi.dev/os/wolfi-signing.rsa.pub",
@@ -181,18 +181,18 @@
         "version": "3.6.5-r0",
         "architecture": "x86_64",
         "signature": {
-          "range": "bytes=0-685",
-          "checksum": "sha1-0KDaQWBYgKpKSjk32PldU6iFhNc="
+          "range": "bytes=0-690",
+          "checksum": "sha1-KlEgrO3HUP3v1kiB5gPr6Ybn43w="
         },
         "control": {
-          "range": "bytes=686-3510",
-          "checksum": "sha1-0raIkRV/nx1m3pnu1ChKwOc9P1o="
+          "range": "bytes=691-3528",
+          "checksum": "sha1-SragGpTzplxijfLrgD4JgaSXyO0="
         },
         "data": {
-          "range": "bytes=3511-2492060",
-          "checksum": "sha256-72B7guev0h3mbBiArWy6P8+9SaL8l1QsnfY9ZD0D9YU="
+          "range": "bytes=3529-2492078",
+          "checksum": "sha256-+b/8R5KkU5MYAi+PYmSKoMmQcoyIcR2yKpsWRCHdN3g="
         },
-        "checksum": "Q10raIkRV/nx1m3pnu1ChKwOc9P1o="
+        "checksum": "Q1SragGpTzplxijfLrgD4JgaSXyO0="
       },
       {
         "name": "zlib",
@@ -675,18 +675,18 @@
         "version": "3.6.5-r0",
         "architecture": "aarch64",
         "signature": {
-          "range": "bytes=0-683",
-          "checksum": "sha1-Uhy3w76ZQOwNyOdKqxPJjiBzLoM="
+          "range": "bytes=0-688",
+          "checksum": "sha1-P9BvTyIS+0a8bzsm8feP9/OOuM4="
         },
         "control": {
-          "range": "bytes=684-3521",
-          "checksum": "sha1-GXgTSMk12x/lMvDIrmP8IiYlZLQ="
+          "range": "bytes=689-3535",
+          "checksum": "sha1-KRWiMMC5bjC9QIgaPRA08Wi65uA="
         },
         "data": {
-          "range": "bytes=3522-2816782",
-          "checksum": "sha256-bgQCpGvcnHgXAhc1lpy6t673H5DXQqHfVVlaaA9TvYU="
+          "range": "bytes=3536-2816796",
+          "checksum": "sha256-FFgZfWcj6rrFj3DPujpfX7+KDoNgWRVqn+Nj6MoYegU="
         },
-        "checksum": "Q1GXgTSMk12x/lMvDIrmP8IiYlZLQ="
+        "checksum": "Q1KRWiMMC5bjC9QIgaPRA08Wi65uA="
       },
       {
         "name": "zlib",
