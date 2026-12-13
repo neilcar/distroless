@@ -25,7 +25,7 @@ elif [[ "$image" == "flaresolverr-base" ]]; then  # FlareSolverr's pod runs as 1
   [[ "$user" == "1000" || "$user" == "flaresolverr" || "$user" == "1000:1000" ]] || fail "user is '$user'"
 elif [[ "$image" == "jdownloader-base" ]]; then  # JDownloader's pod runs as 1000:1000
   [[ "$user" == "1000" || "$user" == "jdownloader" || "$user" == "1000:1000" ]] || fail "user is '$user'"
-elif [[ "$image" == "postgres" ]]; then  # the lxdk8s Postgres pods run as 70:70 (the alpine image's postgres)
+elif [[ "$image" == "postgres" || "$image" == "timescaledb" ]]; then  # the lxdk8s Postgres pods run as 70:70 (the alpine image's postgres)
   [[ "$user" == "70" || "$user" == "postgres" || "$user" == "70:70" ]] || fail "user is '$user'"
 elif [[ "$image" == "runner-base" ]]; then  # the ARC runner runs as 1001, as the official runner image
   [[ "$user" == "1001" || "$user" == "runner" || "$user" == "1001:1001" ]] || fail "user is '$user'"
@@ -670,6 +670,46 @@ CPP
     out=$(docker exec "$cid" psql -U smoke -d postgres -h 127.0.0.1 -Atc \
       'CREATE EXTENSION btree_gin; CREATE EXTENSION pg_trgm; DROP EXTENSION btree_gin; DROP EXTENSION pg_trgm' 2>&1) \
       || fail "contrib extensions: $out"
+    if [[ "$variant" == "runtime" ]]; then
+      shebang_audit
+      has_file /bin/sh && fail "/bin/sh present in the runtime"
+    else
+      tool sh -c true || fail "no /bin/sh in the dev variant"
+    fi
+    ;;
+  timescaledb)
+    # Tracearr's database (lxdk8s fleet/tracearr): uid 70, read-only root, a data volume, emptyDirs for the socket
+    # dir and /tmp, TimescaleDB preloaded. The dev variant makes its cluster with initdb (its /bin/sh); the
+    # runtime has no shell, so the alpine postgres image makes one for it.
+    alpine=postgres:17.11-alpine@sha256:266d3c257594e195b309ae9d1805e54c788f1d7b375f56bf6c367aac6c917e7b
+    vol=$(docker volume create)
+    run=(docker run --user 70:70 --read-only --cap-drop ALL --tmpfs /tmp --tmpfs /var/run/postgresql:uid=70,gid=70
+         -v "$vol":/var/lib/postgresql/data)
+    init_ref=$ref
+    [[ "$variant" == "runtime" ]] && init_ref=$alpine
+    out=$("${run[@]}" --rm --entrypoint initdb "$init_ref" -D /var/lib/postgresql/data/pgdata -U smoke \
+      --auth=trust --locale=en_US.UTF-8 2>&1) || { docker volume rm "$vol" >/dev/null; fail "initdb ($init_ref): $out"; }
+    cid=$("${run[@]}" -d "$ref" -c shared_buffers=32MB -c shared_preload_libraries=timescaledb -c max_locks_per_transaction=256)
+    trap 'docker rm -f "$cid" >/dev/null; docker volume rm "$vol" >/dev/null' EXIT
+    for _ in $(seq 1 30); do
+      docker exec "$cid" pg_isready -U smoke -d postgres -h 127.0.0.1 >/dev/null 2>&1 && break
+      sleep 0.5
+    done
+    docker exec "$cid" pg_isready -U smoke -d postgres -h 127.0.0.1 >/dev/null || { docker logs "$cid" >&2; fail "pg_isready"; }
+    q() { docker exec "$cid" psql -U smoke -d postgres -h 127.0.0.1 -v ON_ERROR_STOP=1 -Atc "$1" 2>&1; }
+    out=$(q 'SHOW server_version_num') || fail "psql: $out"
+    [[ "$out" == 17* ]] || fail "server_version_num: $out"
+    # What Tracearr uses: the extension (TSL part included: continuous aggregates, compression) and pg_trgm.
+    out=$(q 'CREATE EXTENSION timescaledb') || fail "CREATE EXTENSION timescaledb: $out"
+    out=$(q "SELECT extversion FROM pg_extension WHERE extname = 'timescaledb'") || fail "psql: $out"
+    [[ "$out" == 2.* ]] || fail "timescaledb version: $out"
+    out=$(q "CREATE TABLE plays (t timestamptz NOT NULL, u int); SELECT create_hypertable('plays', 't');
+      INSERT INTO plays SELECT now() - i * interval '1 hour', i % 3 FROM generate_series(1, 100) i") || fail "hypertable: $out"
+    out=$(q "CREATE MATERIALIZED VIEW daily WITH (timescaledb.continuous) AS
+      SELECT time_bucket('1 day', t) d, count(*) n FROM plays GROUP BY d") || fail "continuous aggregate (TSL): $out"
+    out=$(q "ALTER TABLE plays SET (timescaledb.compress); SELECT count(compress_chunk(c)) FROM show_chunks('plays') c") \
+      || fail "compression (TSL): $out"
+    out=$(q 'CREATE EXTENSION pg_trgm') || fail "pg_trgm: $out"
     if [[ "$variant" == "runtime" ]]; then
       shebang_audit
       has_file /bin/sh && fail "/bin/sh present in the runtime"
