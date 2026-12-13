@@ -30,8 +30,14 @@ environment:
       - busybox
       - cmake
       - glibc-2.44-dev
+      # The server headers include ICU and GSSAPI headers (Wolfi builds PostgreSQL --with-icu --with-gssapi),
+      # and pg_config reports lz4/zstd; postgresql-17-dev doesn't pull their -dev packages in.
+      - icu-dev
+      - krb5-dev
+      - lz4-dev
       - openssl-dev
       - postgresql-17-dev
+      - zstd-dev
 
 pipeline:
   - uses: git-checkout
