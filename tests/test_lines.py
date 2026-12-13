@@ -26,7 +26,6 @@ from dltools.lines import (
     python_lines,
     python_ssh_lines,
     roon_base_lines,
-    timescaledb_lines,
     runner_base_lines,
     rust_lines,
     sabnzbd_base_lines,
@@ -34,6 +33,7 @@ from dltools.lines import (
     stash_base_lines,
     static_lines,
     tesseract_lines,
+    timescaledb_lines,
     valkey_lines,
 )
 from dltools.wolfi import parse_apkindex
