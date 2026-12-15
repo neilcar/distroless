@@ -176,3 +176,12 @@ def test_render_vendor_env_launcher_without_vendored_files():
 def test_flaresolverr_base_gets_the_env_launcher():
     line = Line("flaresolverr-base", "latest", "chromium", "149.0.7827.53-r0")
     assert render_vendor(CATALOG, line) == {"vendor": []}
+
+
+def test_render_erlang_runtime_leaves_out_the_headline_package():
+    # The release brings its own ERTS: the runtime has only the libraries it loads, the dev variant Erlang itself.
+    line = Line("erlang", "29", "erlang-29", "29.2-r0")
+    runtime, dev = pkgs(render(CATALOG, line, "runtime")), pkgs(render(CATALOG, line, "dev"))
+    assert not any(p.startswith("erlang-29") for p in runtime)
+    assert {"openssl-4.0-libcrypto", "zlib", "ncurses", "libstdc++"} <= set(runtime)
+    assert {"erlang-29=29.2-r0", "erlang-29-dev", "busybox", "gcc", "make", "git"} <= set(dev)

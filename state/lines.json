@@ -167,6 +167,12 @@
       "name": "latest",
       "package": "postgresql-17",
       "version": "17.10-r1"
+    },
+    {
+      "image": "erlang",
+      "name": "29",
+      "package": "erlang-29",
+      "version": "29.2-r0"
     }
   ]
 }

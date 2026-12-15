@@ -717,5 +717,39 @@ CPP
       tool sh -c true || fail "no /bin/sh in the dev variant"
     fi
     ;;
+  erlang)
+    # Magnetissimo's release (neilcar/pyapps-image): it carries the ERTS of the dev variant's erlang-29 and runs
+    # on the runtime, so the runtime must hold every library that ERTS and its NIFs load. The dev variant checks
+    # that list against the real ELF files; the runtime checks it has each of them.
+    libs='libc.so.6 libm.so.6 libstdc++.so.6 libgcc_s.so.1 libcrypto.so.4 libz.so.1 libtinfo.so.6 libncursesw.so.6'
+    if [[ "$variant" == "runtime" ]]; then
+      out=$(tool ldconfig -p) || fail "ldconfig -p"
+      for lib in libc.so.6 libm.so.6 libstdc++.so.6 libgcc_s.so.1 libcrypto.so.4 libz.so.1; do
+        grep -q "$lib" <<<"$out" || fail "no $lib"
+      done
+      grep -qE 'libtinfo.so.6|libncursesw.so.6' <<<"$out" || fail "no terminfo library"
+      shebang_audit
+    else
+      out=$(docker run --rm --read-only --tmpfs /tmp --user 65532:65532 --entrypoint erl "$ref" -noshell -eval '
+        {ok, _} = application:ensure_all_started(crypto),
+        H = binary:encode_hex(crypto:hash(sha256, <<"magnet">>)),
+        io:format("~s ~s~n", [erlang:system_info(otp_release), H]), halt().' 2>&1) || fail "erl: $out"
+      [[ "$out" == "29 "* ]] || fail "erl printed: $out"
+      # Every library an ERTS binary or NIF links (readelf comes with gcc's binutils) is one the runtime ships.
+      out=$(tool sh -c '
+        find /usr/lib/erlang \( -name "*.so" -o -path "*/erts-*/bin/*" \) -type f | while read -r f; do
+          head -c4 "$f" | grep -q ELF || continue
+          case "$f" in */odbc*) continue ;; esac
+          readelf -d "$f" | sed -n "s/.*(NEEDED).*\[\(.*\)\]/\1/p"
+        done | sort -u') || fail "ldd scan"
+      for need in $out; do
+        case "$need" in
+          ld-linux*|libpthread.so.0|libdl.so.2|librt.so.1|libutil.so.1|libresolv.so.2) ;;
+          *) grep -qw -- "$need" <<<"$libs" || fail "ERTS needs $need, which the runtime does not ship" ;;
+        esac
+      done
+      tool sh -c true || fail "no /bin/sh in the dev variant"
+    fi
+    ;;
 esac
 echo "smoke ok: $image/$variant"
