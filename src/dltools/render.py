@@ -23,10 +23,12 @@ def render(catalog: dict, line: Line, variant: str) -> dict:
     image = catalog["images"][line.image]
     spec = image["variants"][variant]
     packages = list(catalog["base_packages"]) + [_fill(p, line) for p in spec["packages"]]
-    # Pin the headline package to its exact version (it may also be a base package).
+    # Pin the headline package to its exact version (it may also be a base package). A variant with
+    # `headline: false` versions by the line without installing it (erlang's runtime holds only the
+    # libraries a release's own ERTS loads); one that lists it still gets it pinned.
     pin = f"{line.package}={line.version}"
     packages = [pin if p == line.package else p for p in packages]
-    if pin not in packages:
+    if pin not in packages and spec.get("headline", True):
         packages.append(pin)
 
     accounts = dict(catalog["accounts"])

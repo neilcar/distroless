@@ -816,6 +816,8 @@ images:
     lines: ["29"]
     variants:
       runtime:
+        # No erlang-29 here (headline: false): its own scripts (erl, escripts) would need a shell.
+        headline: false
         packages: ["libstdc++", "libgcc", "openssl-4.0-libcrypto", "zlib", "ncurses", "ca-certificates-bundle", "tzdata"]
       dev:
         packages: ["{package}", "{package}-dev", "libstdc++", "libgcc", "openssl-4.0-libcrypto", "openssl-4.0-dev", "zlib", "ncurses", "ca-certificates-bundle", "tzdata", "busybox", "git", "gcc", "glibc-dev", "make"]
