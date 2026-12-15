@@ -130,7 +130,7 @@
       "image": "nodejs",
       "name": "26",
       "package": "nodejs-26",
-      "version": "26.15.0-r0"
+      "version": "26.15.0-r1"
     },
     {
       "image": "music-videos-base",
@@ -154,7 +154,7 @@
       "image": "n8n-base",
       "name": "latest",
       "package": "nodejs-26",
-      "version": "26.15.0-r0"
+      "version": "26.15.0-r1"
     },
     {
       "image": "roon-base",
