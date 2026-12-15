@@ -802,3 +802,26 @@ images:
     paths:
       - {path: /tmp, type: directory, permissions: 01777, uid: 0, gid: 0}
       - {path: /home/node, type: directory, permissions: 0755, uid: 1000, gid: 1000}
+
+  erlang:
+    # Shell-free runtime for Elixir and Erlang releases (neilcar/pyapps-image's Magnetissimo). A release
+    # built with `include_erts: true` carries its own ERTS, so the runtime holds only what ERTS and the
+    # standard NIFs load: glibc, libstdc++/libgcc (the JIT), OpenSSL 4.0's libcrypto (crypto), zlib and
+    # ncurses' terminfo, plus the CA bundle and tzdata. Start the release's erts-*/bin/erlexec directly
+    # with ROOTDIR, BINDIR, EMU and PROGNAME set, since bin/<release> is a shell script. The dev variant
+    # is the build stage: Wolfi's Erlang/OTP 29 (whose ERTS the release copies, so the two always match),
+    # its headers, gcc and make for NIFs, git for git dependencies, and busybox. Wolfi has no Elixir: the
+    # build stage installs upstream's precompiled release for this OTP (pinned by sha256 there).
+    # Versioned by erlang-29. Runs as 65532 unless the Dockerfile says otherwise.
+    lines: ["29"]
+    variants:
+      runtime:
+        packages: ["libstdc++", "libgcc", "openssl-4.0-libcrypto", "zlib", "ncurses", "ca-certificates-bundle", "tzdata"]
+      dev:
+        packages: ["{package}", "{package}-dev", "libstdc++", "libgcc", "openssl-4.0-libcrypto", "openssl-4.0-dev", "zlib", "ncurses", "ca-certificates-bundle", "tzdata", "busybox", "git", "gcc", "glibc-dev", "make"]
+        entrypoint: "/bin/sh"
+    environment:
+      # Elixir warns at boot unless the locale is UTF-8; glibc's built-in C.UTF-8 needs no locale package.
+      LANG: C.UTF-8
+    paths:
+      - {path: /tmp, type: directory, permissions: 01777, uid: 0, gid: 0}

@@ -2995,3 +2995,17 @@ S:1
 I:1
 T:
 
+P:erlang-29
+V:29.1-r0
+A:aarch64
+S:1
+I:1
+T:
+
+P:erlang-29
+V:29.2-r0
+A:aarch64
+S:1
+I:1
+T:
+
