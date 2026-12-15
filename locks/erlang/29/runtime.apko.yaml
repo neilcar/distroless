@@ -14,7 +14,6 @@ contents:
   - ncurses
   - ca-certificates-bundle
   - tzdata
-  - erlang-29=29.2-r0
 accounts:
   groups:
   - groupname: nonroot
