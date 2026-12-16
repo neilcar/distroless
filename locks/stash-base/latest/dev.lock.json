@@ -2153,22 +2153,22 @@
       },
       {
         "name": "exiftool",
-        "url": "https://packages.wolfi.dev/os/x86_64/exiftool-13.68-r1.apk",
-        "version": "13.68-r1",
+        "url": "https://packages.wolfi.dev/os/x86_64/exiftool-13.69-r0.apk",
+        "version": "13.69-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16749",
-          "checksum": "sha1-5gd5uYCbYBv1XZeVScv0PlCJi/Q="
+          "range": "bytes=0-16736",
+          "checksum": "sha1-2I8ptZc4X6MUnPwtRa/jNLgD0Gw="
         },
         "data": {
-          "range": "bytes=16750-6058062",
-          "checksum": "sha256-IGsLApkzstYQ8/jxOSXwe5hpvD5nPH+mU/1s+U9+eRQ="
+          "range": "bytes=16737-6067622",
+          "checksum": "sha256-92Kby/XQQcMPn+Y6H2ofHHznLuhzYKQz6jQMVRfpklA="
         },
-        "checksum": "Q15gd5uYCbYBv1XZeVScv0PlCJi/Q="
+        "checksum": "Q12I8ptZc4X6MUnPwtRa/jNLgD0Gw="
       },
       {
         "name": "ffmpeg-9.1-libavutil61",
@@ -5858,22 +5858,22 @@
       },
       {
         "name": "exiftool",
-        "url": "https://packages.wolfi.dev/os/aarch64/exiftool-13.68-r1.apk",
-        "version": "13.68-r1",
+        "url": "https://packages.wolfi.dev/os/aarch64/exiftool-13.69-r0.apk",
+        "version": "13.69-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16780",
-          "checksum": "sha1-eBZEq9s9W/KiDw9WCk+4PdOQFUs="
+          "range": "bytes=0-16765",
+          "checksum": "sha1-zZTAsbxP1cjfV3XdQ4Yo7meBcD0="
         },
         "data": {
-          "range": "bytes=16781-6058093",
-          "checksum": "sha256-xuYe8M8auyfK2aWCN0y5LC9KED89ag/EtPXp6Z53M0o="
+          "range": "bytes=16766-6067649",
+          "checksum": "sha256-EWu8rjm0seekUS6zzrBq3h5qCvbBUKjV8VsBo9XFAnE="
         },
-        "checksum": "Q1eBZEq9s9W/KiDw9WCk+4PdOQFUs="
+        "checksum": "Q1zZTAsbxP1cjfV3XdQ4Yo7meBcD0="
       },
       {
         "name": "ffmpeg-9.1-libavutil61",
