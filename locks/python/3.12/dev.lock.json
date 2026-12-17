@@ -789,22 +789,22 @@
       },
       {
         "name": "uv",
-        "url": "https://packages.wolfi.dev/os/x86_64/uv-0.13.16-r0.apk",
-        "version": "0.13.16-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/uv-0.13.17-r0.apk",
+        "version": "0.13.17-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-21462",
-          "checksum": "sha1-feblBh/ffaNyFuC8gLHpX0MAj8Q="
+          "range": "bytes=0-21494",
+          "checksum": "sha1-ER2wC870YGD8N4PIEYEoKjf8vYM="
         },
         "data": {
-          "range": "bytes=21463-20667813",
-          "checksum": "sha256-jHxD4D7ege4Bztn+12R4L/Heh+mhgWMsGcVe6BGR7hQ="
+          "range": "bytes=21495-20557534",
+          "checksum": "sha256-YkENycGmffERccZb9CkWnwyg4pvMgeajFnY9L8YkaOc="
         },
-        "checksum": "Q1feblBh/ffaNyFuC8gLHpX0MAj8Q="
+        "checksum": "Q1ER2wC870YGD8N4PIEYEoKjf8vYM="
       },
       {
         "name": "wolfi-baselayout",
@@ -1568,22 +1568,22 @@
       },
       {
         "name": "uv",
-        "url": "https://packages.wolfi.dev/os/aarch64/uv-0.13.16-r0.apk",
-        "version": "0.13.16-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/uv-0.13.17-r0.apk",
+        "version": "0.13.17-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-21482",
-          "checksum": "sha1-oxgnk4WMYC+/QEipdE9AE+VrHpY="
+          "range": "bytes=0-21526",
+          "checksum": "sha1-9TyIYjhuIO7/8KZt8CeXW5hxv/M="
         },
         "data": {
-          "range": "bytes=21483-19347801",
-          "checksum": "sha256-LSVoxxrDt4nUy8pO2EWux+hQ1CNddIjQkeqPIekt66E="
+          "range": "bytes=21527-19319925",
+          "checksum": "sha256-2EPD5LG8q8AwSCjxSpiTqjupBpop0HPU8ySUL3uBoqY="
         },
-        "checksum": "Q1oxgnk4WMYC+/QEipdE9AE+VrHpY="
+        "checksum": "Q19TyIYjhuIO7/8KZt8CeXW5hxv/M="
       }
     ]
   }

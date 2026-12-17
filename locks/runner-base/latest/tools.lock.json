@@ -1549,22 +1549,22 @@
       },
       {
         "name": "gh",
-        "url": "https://packages.wolfi.dev/os/x86_64/gh-2.107.0-r1.apk",
-        "version": "2.107.0-r1",
+        "url": "https://packages.wolfi.dev/os/x86_64/gh-2.108.0-r0.apk",
+        "version": "2.108.0-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16416",
-          "checksum": "sha1-JJIiyKtV4794pfNI9LNdytWZ8EM="
+          "range": "bytes=0-15527",
+          "checksum": "sha1-YoBFANAALA+eFrPw3ki70FhiOfw="
         },
         "data": {
-          "range": "bytes=16417-16426240",
-          "checksum": "sha256-aYUPv9iI/6dpUgcdbSRudMrU45GIRRQaZyEK0dxI030="
+          "range": "bytes=15528-16414938",
+          "checksum": "sha256-NVr+Ropje+71zArU80QlhGqWxLTARw9tOT/uqkh3LmI="
         },
-        "checksum": "Q1JJIiyKtV4794pfNI9LNdytWZ8EM="
+        "checksum": "Q1YoBFANAALA+eFrPw3ki70FhiOfw="
       },
       {
         "name": "glibc-2.44-iconv-common",
@@ -3753,22 +3753,22 @@
       },
       {
         "name": "gh",
-        "url": "https://packages.wolfi.dev/os/aarch64/gh-2.107.0-r1.apk",
-        "version": "2.107.0-r1",
+        "url": "https://packages.wolfi.dev/os/aarch64/gh-2.108.0-r0.apk",
+        "version": "2.108.0-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16445",
-          "checksum": "sha1-hmzTb3xdihYt+gcTH6nN5rLUu9A="
+          "range": "bytes=0-15559",
+          "checksum": "sha1-loA0Bh9bq6wxbnCgOYlZV1vkXfs="
         },
         "data": {
-          "range": "bytes=16446-14864760",
-          "checksum": "sha256-/hOyzxQum9FR58y+kxmP8cUNbfBU5hb4XGLb5aReZu0="
+          "range": "bytes=15560-14896017",
+          "checksum": "sha256-W/uG8U1k07ahkA3VTUIvh0rcL3yN2RLjd7fTYJb6I7Q="
         },
-        "checksum": "Q1hmzTb3xdihYt+gcTH6nN5rLUu9A="
+        "checksum": "Q1loA0Bh9bq6wxbnCgOYlZV1vkXfs="
       },
       {
         "name": "glibc-2.44-iconv-common",

@@ -2419,22 +2419,22 @@
       },
       {
         "name": "libpciaccess",
-        "url": "https://packages.wolfi.dev/os/x86_64/libpciaccess-0.19-r5.apk",
-        "version": "0.19-r5",
+        "url": "https://packages.wolfi.dev/os/x86_64/libpciaccess-0.19.1-r0.apk",
+        "version": "0.19.1-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-13429",
-          "checksum": "sha1-n7ofcw7+2OHtOnCi4VzyeisGWXg="
+          "range": "bytes=0-16513",
+          "checksum": "sha1-uaw2UCgWbGtpeMqTA9qwZUQoSU4="
         },
         "data": {
-          "range": "bytes=13430-36558",
-          "checksum": "sha256-81BvnRpEoBWpNwH1YFckD3PUdrD2mrab75KRLap/o0Q="
+          "range": "bytes=16514-39485",
+          "checksum": "sha256-+35UKFu2SUwLK0QTnjG/Y3y/mcY/dJajjdKXf0bvwGA="
         },
-        "checksum": "Q1n7ofcw7+2OHtOnCi4VzyeisGWXg="
+        "checksum": "Q1uaw2UCgWbGtpeMqTA9qwZUQoSU4="
       },
       {
         "name": "libdrm-libs",
