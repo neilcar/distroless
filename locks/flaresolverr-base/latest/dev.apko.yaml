@@ -19,7 +19,6 @@ contents:
   - bash
   - py3.11-pip
   - uv
-  - python-3.13-base=3.13.15-r8
 accounts:
   groups:
   - groupname: nonroot
