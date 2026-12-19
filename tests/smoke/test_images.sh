@@ -33,6 +33,8 @@ elif [[ "$image" == "n8n-base" ]]; then  # n8n's pods run as 1000:1000 (upstream
   [[ "$user" == "1000" || "$user" == "node" || "$user" == "1000:1000" ]] || fail "user is '$user'"
 elif [[ "$image" == "music-videos-base" ]]; then  # the music-video fetcher Job runs as 1000:1000
   [[ "$user" == "1000" || "$user" == "mv" || "$user" == "1000:1000" ]] || fail "user is '$user'"
+elif [[ "$image" == "litellm-base" ]]; then  # LiteLLM's pod runs as 1000:1000
+  [[ "$user" == "1000" || "$user" == "litellm" || "$user" == "1000:1000" ]] || fail "user is '$user'"
 else
   [[ "$user" == "65532" || "$user" == "nonroot" || "$user" == "65532:65532" ]] || fail "user is '$user'"
 fi
@@ -716,6 +718,27 @@ CPP
     else
       tool sh -c true || fail "no /bin/sh in the dev variant"
     fi
+    ;;
+  litellm-base)
+    # LiteLLM's pod: Python 3.13 as uid 1000 with a read-only root, Node 26 for the Prisma CLI, and OpenSSL 3's
+    # libssl for Prisma's debian-openssl-3.0.x engines (they load libssl.so.3 and libcrypto.so.3).
+    out=$(docker run --rm --read-only --tmpfs /tmp --user 1000:1000 --cap-drop ALL --entrypoint python3.13 "$ref" -c '
+import ctypes, pwd, os, ssl, subprocess
+assert pwd.getpwuid(os.getuid()).pw_name == "litellm"
+ctypes.CDLL("libssl.so.3"); ctypes.CDLL("libcrypto.so.3"); ctypes.CDLL("libstdc++.so.6")
+assert ssl.create_default_context().cert_store_stats()["x509_ca"] > 0
+r = subprocess.run(["node", "-e", "console.log(process.version)"], capture_output=True, text=True, check=True)
+assert r.stdout.startswith("v26."), r.stdout
+print("litellm ok")' 2>&1) || fail "python3.13 -> node/libssl: $out"
+    [[ "$out" == "litellm ok" ]] || fail "litellm-base check printed: $out"
+    if [[ "$variant" == "runtime" ]]; then
+      has_file /bin/sh && fail "/bin/sh present in the runtime"
+    else
+      tool sh -c true || fail "no /bin/sh in the dev variant"
+      out=$(tool npm --version 2>&1) || fail "npm --version: $out"
+      out=$(tool uv --version 2>&1) || fail "uv --version: $out"
+    fi
+    # No shebang audit, as for python-ssh (CPython stdlib's `#!/usr/bin/env python3` modules).
     ;;
   erlang)
     # Magnetissimo's release (neilcar/pyapps-image): it carries the ERTS of the dev variant's erlang-29 and runs
