@@ -173,6 +173,12 @@
       "name": "29",
       "package": "erlang-29",
       "version": "29.2-r0"
+    },
+    {
+      "image": "litellm-base",
+      "name": "latest",
+      "package": "python-3.13",
+      "version": "3.13.15-r8"
     }
   ]
 }
