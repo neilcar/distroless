@@ -73,6 +73,8 @@ N8N_BASE_PACKAGE = NODEJS_PACKAGE
 # ships; a release carries its own ERTS from the dev variant's erlang-29, so both follow that package.
 ERLANG_LINE = "29"
 ERLANG_PACKAGE = f"erlang-{ERLANG_LINE}"
+# litellm-base (neilcar/pyapps-image's LiteLLM) is versioned by its Python, the one upstream's image runs.
+LITELLM_BASE_PACKAGE = "python-3.13"
 
 
 @dataclass(frozen=True)
@@ -204,6 +206,12 @@ def erlang_lines(indexes) -> list[Line]:
     """The single `29` line (Erlang/OTP 29), headed by erlang-29's newest released version."""
     v = newest_released_all_arches(indexes, ERLANG_PACKAGE)
     return [Line("erlang", ERLANG_LINE, ERLANG_PACKAGE, v)] if v else []
+
+
+def litellm_base_lines(indexes) -> list[Line]:
+    """The single `latest` line, headed by Python 3.13's newest released version."""
+    v = newest_released_all_arches(indexes, LITELLM_BASE_PACKAGE)
+    return [Line("litellm-base", "latest", LITELLM_BASE_PACKAGE, v)] if v else []
 
 
 def runner_base_lines(indexes) -> list[Line]:
@@ -363,7 +371,8 @@ def _order(line: Line) -> tuple:
             "sabnzbd-base": 6, "servarr-base": 7, "beets-base": 8, "debug": 9, "python-ssh": 10, "ci-tools": 11, "valkey": 12,
             "rust": 13, "cc": 14, "flaresolverr-base": 15, "jdownloader-base": 16, "nodejs": 17,
             "music-videos-base": 18, "postgres": 19, "runner-base": 20,
-            "n8n-base": 21, "roon-base": 22, "timescaledb": 23, "erlang": 24}.get(line.image, 25)
+            "n8n-base": 21, "roon-base": 22, "timescaledb": 23, "erlang": 24,
+            "litellm-base": 25}.get(line.image, 26)
     sub = version_key(line.name) if line.image == "python" else list(NGINX_LINES).index(
         line.name
     ) if line.name in NGINX_LINES else 0
@@ -396,7 +405,7 @@ def discover(
         + ci_tools_lines(indexes) + valkey_lines(indexes) + rust_lines(indexes) + cc_lines(indexes)
         + flaresolverr_base_lines(indexes) + jdownloader_base_lines(indexes) + nodejs_lines(indexes)
         + music_videos_base_lines(indexes) + postgres_lines(indexes) + runner_base_lines(indexes) + n8n_base_lines(indexes)
-        + roon_base_lines(indexes) + timescaledb_lines(indexes) + erlang_lines(indexes)
+        + roon_base_lines(indexes) + timescaledb_lines(indexes) + erlang_lines(indexes) + litellm_base_lines(indexes)
     )
     present = {(ln.image, ln.name) for ln in lines}
     cycles = {c.get("cycle"): c for c in eol or []}

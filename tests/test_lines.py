@@ -17,6 +17,7 @@ from dltools.lines import (
     flaresolverr_base_lines,
     jdownloader_base_lines,
     libvips_behind,
+    litellm_base_lines,
     melange_version,
     music_videos_base_lines,
     n8n_base_lines,
@@ -236,7 +237,7 @@ def test_tesseract_line(indexes):
 
 def test_discover_includes_tesseract_before_sabnzbd_base(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-20] == Line("tesseract", "latest", "tesseract", "5.5.2-r8")
+    assert lines[-21] == Line("tesseract", "latest", "tesseract", "5.5.2-r8")
 
 
 def test_sabnzbd_base_line(indexes):
@@ -247,7 +248,7 @@ def test_sabnzbd_base_line(indexes):
 
 def test_discover_includes_sabnzbd_base_before_servarr_base(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-19] == Line("sabnzbd-base", "latest", "python-3.14", "3.14.7-r8")
+    assert lines[-20] == Line("sabnzbd-base", "latest", "python-3.14", "3.14.7-r8")
 
 
 def test_servarr_base_line(indexes):
@@ -258,7 +259,7 @@ def test_servarr_base_line(indexes):
 
 def test_discover_includes_servarr_base_before_beets_base(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-18] == Line("servarr-base", "latest", "libicu79", "79.1-r1")
+    assert lines[-19] == Line("servarr-base", "latest", "libicu79", "79.1-r1")
 
 
 def test_beets_base_line(indexes):
@@ -269,7 +270,7 @@ def test_beets_base_line(indexes):
 
 def test_discover_includes_beets_base_before_debug(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-17] == Line("beets-base", "latest", "python-3.12", "3.12.15-r6")
+    assert lines[-18] == Line("beets-base", "latest", "python-3.12", "3.12.15-r6")
 
 
 def test_debug_line(indexes):
@@ -280,7 +281,7 @@ def test_debug_line(indexes):
 
 def test_discover_includes_debug_before_python_ssh(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-16] == Line("debug", "latest", "bash", "5.3-r14")
+    assert lines[-17] == Line("debug", "latest", "bash", "5.3-r14")
 
 
 def test_python_ssh_line(indexes):
@@ -291,7 +292,7 @@ def test_python_ssh_line(indexes):
 
 def test_discover_includes_python_ssh_before_ci_tools(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-15] == Line("python-ssh", "latest", "python-3.12", "3.12.15-r6")
+    assert lines[-16] == Line("python-ssh", "latest", "python-3.12", "3.12.15-r6")
 
 
 def test_ci_tools_line(indexes):
@@ -302,7 +303,7 @@ def test_ci_tools_line(indexes):
 
 def test_discover_includes_ci_tools_before_valkey(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-14] == Line("ci-tools", "latest", "curl", "8.17.0-r1")
+    assert lines[-15] == Line("ci-tools", "latest", "curl", "8.17.0-r1")
 
 
 def test_valkey_line(indexes):
@@ -324,7 +325,7 @@ def test_cc_line(indexes):
 
 def test_discover_includes_valkey_rust_cc_last(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-13:-10] == [
+    assert lines[-14:-11] == [
         Line("valkey", "latest", "valkey-9.0", "9.0.4-r0"),
         Line("rust", "latest", "rust-1.99", "1.99.1-r2"),
         Line("cc", "latest", "libgcc", "16.2.0-r2"),
@@ -345,7 +346,7 @@ def test_jdownloader_base_line(indexes):
 
 def test_discover_includes_flaresolverr_and_jdownloader_bases_before_nodejs(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-10:-8] == [
+    assert lines[-11:-9] == [
         Line("flaresolverr-base", "latest", "chromium", "149.0.7827.53-r0"),
         Line("jdownloader-base", "latest", "openjdk-21-jre", "21.0.13.0.3-r0"),
     ]
@@ -360,7 +361,7 @@ def test_nodejs_line(indexes):
 
 def test_discover_includes_nodejs_before_music_videos_base(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-8] == Line("nodejs", "26", "nodejs-26", "26.13.0-r0")
+    assert lines[-9] == Line("nodejs", "26", "nodejs-26", "26.13.0-r0")
 
 
 def test_music_videos_base_line(indexes):
@@ -371,7 +372,7 @@ def test_music_videos_base_line(indexes):
 
 def test_discover_includes_music_videos_base_last(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-7] == Line("music-videos-base", "latest", "python-3.12", "3.12.15-r6")
+    assert lines[-8] == Line("music-videos-base", "latest", "python-3.12", "3.12.15-r6")
 
 
 def test_postgres_line(indexes):
@@ -383,7 +384,7 @@ def test_postgres_line(indexes):
 
 def test_discover_includes_postgres_before_runner_base(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-6] == Line("postgres", "latest", "postgresql-17", "17.11-r0")
+    assert lines[-7] == Line("postgres", "latest", "postgresql-17", "17.11-r0")
 
 
 def test_runner_base_line(indexes):
@@ -394,7 +395,7 @@ def test_runner_base_line(indexes):
 
 def test_discover_includes_runner_base_before_n8n_base(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-5] == Line("runner-base", "latest", "git", "2.53.0-r0")
+    assert lines[-6] == Line("runner-base", "latest", "git", "2.53.0-r0")
 
 
 def test_n8n_base_line(indexes):
@@ -405,7 +406,7 @@ def test_n8n_base_line(indexes):
 
 def test_discover_includes_n8n_base_before_roon_base(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-4] == Line("n8n-base", "latest", "nodejs-26", "26.13.0-r0")
+    assert lines[-5] == Line("n8n-base", "latest", "nodejs-26", "26.13.0-r0")
 
 
 def test_roon_base_line(indexes):
@@ -416,7 +417,7 @@ def test_roon_base_line(indexes):
 
 def test_discover_includes_roon_base_before_timescaledb(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-3] == Line("roon-base", "latest", "libicu79", "79.1-r1")
+    assert lines[-4] == Line("roon-base", "latest", "libicu79", "79.1-r1")
 
 
 def test_timescaledb_line(indexes):
@@ -427,7 +428,7 @@ def test_timescaledb_line(indexes):
 
 def test_discover_includes_timescaledb_before_erlang(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-2] == Line("timescaledb", "latest", "postgresql-17", "17.11-r0")
+    assert lines[-3] == Line("timescaledb", "latest", "postgresql-17", "17.11-r0")
 
 
 def test_erlang_line(indexes):
@@ -436,6 +437,17 @@ def test_erlang_line(indexes):
     assert erlang_lines({"x86_64": {}, "aarch64": {}}) == []
 
 
-def test_discover_includes_erlang_last(indexes, eol):
+def test_discover_includes_erlang_before_litellm_base(indexes, eol):
     lines, _ = discover(indexes, eol, TODAY, current=[])
-    assert lines[-1] == Line("erlang", "29", "erlang-29", "29.2-r0")
+    assert lines[-2] == Line("erlang", "29", "erlang-29", "29.2-r0")
+
+
+def test_litellm_base_line(indexes):
+    # One `latest` line headed by Python 3.13's newest released version on both arches.
+    assert litellm_base_lines(indexes) == [Line("litellm-base", "latest", "python-3.13", "3.13.15-r8")]
+    assert litellm_base_lines({"x86_64": {}, "aarch64": {}}) == []
+
+
+def test_discover_includes_litellm_base_last(indexes, eol):
+    lines, _ = discover(indexes, eol, TODAY, current=[])
+    assert lines[-1] == Line("litellm-base", "latest", "python-3.13", "3.13.15-r8")

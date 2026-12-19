@@ -71,11 +71,13 @@ def test_cli_sync_writes_state_and_configs(tmp_path, offline, capsys):
         "timescaledb/latest/dev.apko.yaml",
         "erlang/29/runtime.apko.yaml",
         "erlang/29/dev.apko.yaml",
+        "litellm-base/latest/runtime.apko.yaml",
+        "litellm-base/latest/dev.apko.yaml",
     ]:
         assert (locks / rel).is_file(), rel
     assert not (locks / "python/3.10").exists()
     assert not (locks / "nginx/stable").exists()  # not in the catalog's nginx lines
-    assert sum(e["kind"] == "line_added" for e in events) == 29  # static + 5 python + mainline + photoprism-base + stash-base + tesseract + sabnzbd-base + servarr-base + beets-base + debug + python-ssh + ci-tools + valkey + rust + cc + flaresolverr-base + jdownloader-base + nodejs + music-videos-base + postgres + runner-base + n8n-base + roon-base + timescaledb + erlang
+    assert sum(e["kind"] == "line_added" for e in events) == 30  # static + 5 python + mainline + photoprism-base + stash-base + tesseract + sabnzbd-base + servarr-base + beets-base + debug + python-ssh + ci-tools + valkey + rust + cc + flaresolverr-base + jdownloader-base + nodejs + music-videos-base + postgres + runner-base + n8n-base + roon-base + timescaledb + erlang + litellm-base
 
 
 def test_cli_sync_second_run_is_a_no_op(tmp_path, offline, capsys):
