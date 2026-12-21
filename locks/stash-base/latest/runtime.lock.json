@@ -1336,22 +1336,22 @@
       },
       {
         "name": "rav1e",
-        "url": "https://packages.wolfi.dev/os/x86_64/rav1e-0.8.1-r16.apk",
-        "version": "0.8.1-r16",
+        "url": "https://packages.wolfi.dev/os/x86_64/rav1e-0.8.1-r17.apk",
+        "version": "0.8.1-r17",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-19427",
-          "checksum": "sha1-ptgH+O+u2fmBaPrmNIozxcIKrd4="
+          "range": "bytes=0-19462",
+          "checksum": "sha1-je6bM3FhEDt6Cjk9NQammSoRGuQ="
         },
         "data": {
-          "range": "bytes=19428-3526533",
-          "checksum": "sha256-NzimIfrHasJ9kf/dFD1/ic5OSfg5s+zupsyVKn2qBoQ="
+          "range": "bytes=19463-3526488",
+          "checksum": "sha256-n3MEJg1UyjtTXS2TM9MtYbVKEwsVcowUXjaAbVH7AGU="
         },
-        "checksum": "Q1ptgH+O+u2fmBaPrmNIozxcIKrd4="
+        "checksum": "Q1je6bM3FhEDt6Cjk9NQammSoRGuQ="
       },
       {
         "name": "libsvtav1enc4",
@@ -2476,22 +2476,22 @@
       },
       {
         "name": "py3.12-soupsieve",
-        "url": "https://packages.wolfi.dev/os/x86_64/py3.12-soupsieve-4.1.5-r0.apk",
-        "version": "4.1.5-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/py3.12-soupsieve-4.1.6-r0.apk",
+        "version": "4.1.6-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-17571",
-          "checksum": "sha1-+Su3UdM3tYUDlBvAYDwENTr/j3s="
+          "range": "bytes=0-17587",
+          "checksum": "sha1-vpcXj9+rrLsj0TE+/S2JPnWkilE="
         },
         "data": {
-          "range": "bytes=17572-186763",
-          "checksum": "sha256-wlW50ZBjf4Q00jGmNkUGNKR4TkDh0kdFavee6dlzJC4="
+          "range": "bytes=17588-193584",
+          "checksum": "sha256-uOYDLNlq5ieo7Rg51yaBRldwLK7cLL7mG1Ji/+iAUKE="
         },
-        "checksum": "Q1+Su3UdM3tYUDlBvAYDwENTr/j3s="
+        "checksum": "Q1vpcXj9+rrLsj0TE+/S2JPnWkilE="
       },
       {
         "name": "py3.12-beautifulsoup4",
@@ -4186,22 +4186,22 @@
       },
       {
         "name": "rav1e",
-        "url": "https://packages.wolfi.dev/os/aarch64/rav1e-0.8.1-r16.apk",
-        "version": "0.8.1-r16",
+        "url": "https://packages.wolfi.dev/os/aarch64/rav1e-0.8.1-r17.apk",
+        "version": "0.8.1-r17",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-19455",
-          "checksum": "sha1-QlAa5cUI+MJeHCDkt80cnRQPjqI="
+          "range": "bytes=0-19490",
+          "checksum": "sha1-nB4BPD3270RbySaBuuCTXSGsVLo="
         },
         "data": {
-          "range": "bytes=19456-2836074",
-          "checksum": "sha256-c6E9kU8dfmfFtZZk+dDp6hc8kc0VDUTm6c5xXwz8GQw="
+          "range": "bytes=19491-2836136",
+          "checksum": "sha256-9OFGeVkUO+tuvzhcO5j0P9Icc8IoPyp1gCPuOu4fwtM="
         },
-        "checksum": "Q1QlAa5cUI+MJeHCDkt80cnRQPjqI="
+        "checksum": "Q1nB4BPD3270RbySaBuuCTXSGsVLo="
       },
       {
         "name": "libsvtav1enc4",
@@ -5326,22 +5326,22 @@
       },
       {
         "name": "py3.12-soupsieve",
-        "url": "https://packages.wolfi.dev/os/aarch64/py3.12-soupsieve-4.1.5-r0.apk",
-        "version": "4.1.5-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/py3.12-soupsieve-4.1.6-r0.apk",
+        "version": "4.1.6-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-17614",
-          "checksum": "sha1-VZrPMxd28Po3y7QC3HCrIZ/qQEU="
+          "range": "bytes=0-17627",
+          "checksum": "sha1-6Ea4umOKMeiYcEp3q92WID+zM20="
         },
         "data": {
-          "range": "bytes=17615-186810",
-          "checksum": "sha256-lKrXwAeJatqK/rJ2HnzLUdKrzzbY5GzSu79ycvD39mI="
+          "range": "bytes=17628-193618",
+          "checksum": "sha256-IziGjI2p96qOMju8YX7aFMLjAK3UqQY6MveDXr0GVOM="
         },
-        "checksum": "Q1VZrPMxd28Po3y7QC3HCrIZ/qQEU="
+        "checksum": "Q16Ea4umOKMeiYcEp3q92WID+zM20="
       },
       {
         "name": "py3.12-beautifulsoup4",

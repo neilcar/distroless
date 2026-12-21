@@ -172,7 +172,7 @@
       "image": "erlang",
       "name": "29",
       "package": "erlang-29",
-      "version": "29.2-r0"
+      "version": "29.2.1-r0"
     },
     {
       "image": "litellm-base",

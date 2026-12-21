@@ -576,22 +576,22 @@
       },
       {
         "name": "rav1e",
-        "url": "https://packages.wolfi.dev/os/x86_64/rav1e-0.8.1-r16.apk",
-        "version": "0.8.1-r16",
+        "url": "https://packages.wolfi.dev/os/x86_64/rav1e-0.8.1-r17.apk",
+        "version": "0.8.1-r17",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-19427",
-          "checksum": "sha1-ptgH+O+u2fmBaPrmNIozxcIKrd4="
+          "range": "bytes=0-19462",
+          "checksum": "sha1-je6bM3FhEDt6Cjk9NQammSoRGuQ="
         },
         "data": {
-          "range": "bytes=19428-3526533",
-          "checksum": "sha256-NzimIfrHasJ9kf/dFD1/ic5OSfg5s+zupsyVKn2qBoQ="
+          "range": "bytes=19463-3526488",
+          "checksum": "sha256-n3MEJg1UyjtTXS2TM9MtYbVKEwsVcowUXjaAbVH7AGU="
         },
-        "checksum": "Q1ptgH+O+u2fmBaPrmNIozxcIKrd4="
+        "checksum": "Q1je6bM3FhEDt6Cjk9NQammSoRGuQ="
       },
       {
         "name": "libsvtav1enc4",
@@ -3483,22 +3483,22 @@
       },
       {
         "name": "rav1e",
-        "url": "https://packages.wolfi.dev/os/aarch64/rav1e-0.8.1-r16.apk",
-        "version": "0.8.1-r16",
+        "url": "https://packages.wolfi.dev/os/aarch64/rav1e-0.8.1-r17.apk",
+        "version": "0.8.1-r17",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-19455",
-          "checksum": "sha1-QlAa5cUI+MJeHCDkt80cnRQPjqI="
+          "range": "bytes=0-19490",
+          "checksum": "sha1-nB4BPD3270RbySaBuuCTXSGsVLo="
         },
         "data": {
-          "range": "bytes=19456-2836074",
-          "checksum": "sha256-c6E9kU8dfmfFtZZk+dDp6hc8kc0VDUTm6c5xXwz8GQw="
+          "range": "bytes=19491-2836136",
+          "checksum": "sha256-9OFGeVkUO+tuvzhcO5j0P9Icc8IoPyp1gCPuOu4fwtM="
         },
-        "checksum": "Q1QlAa5cUI+MJeHCDkt80cnRQPjqI="
+        "checksum": "Q1nB4BPD3270RbySaBuuCTXSGsVLo="
       },
       {
         "name": "libsvtav1enc4",
