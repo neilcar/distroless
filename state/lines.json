@@ -124,7 +124,7 @@
       "image": "jdownloader-base",
       "name": "latest",
       "package": "openjdk-21-jre",
-      "version": "21.0.13.1-r2"
+      "version": "21.0.13.1-r3"
     },
     {
       "image": "nodejs",
@@ -148,7 +148,7 @@
       "image": "runner-base",
       "name": "latest",
       "package": "git",
-      "version": "2.56.1-r4"
+      "version": "2.98.0-r0"
     },
     {
       "image": "n8n-base",

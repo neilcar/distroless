@@ -7,7 +7,7 @@ contents:
   - wolfi-baselayout
   - ca-certificates-bundle
   - tzdata
-  - git=2.56.1-r4
+  - git=2.98.0-r0
   - bash
   - coreutils
   - findutils
