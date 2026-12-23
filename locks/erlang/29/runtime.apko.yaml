@@ -9,7 +9,7 @@ contents:
   - tzdata
   - libstdc++
   - libgcc
-  - openssl-4.0-libcrypto
+  - openssl-4.0-libcrypto=4.0.4-r6
   - zlib
   - ncurses
   - ca-certificates-bundle

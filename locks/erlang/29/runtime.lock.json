@@ -2,7 +2,7 @@
   "version": "v1",
   "config": {
     "name": "locks/erlang/29/runtime.apko.yaml",
-    "checksum": "sha256-7/GGX1vMo2sDolp7RsAV+bjRlxnDccYfiCsSttS8anE="
+    "checksum": "sha256-1XuPmACq4ftYiLlnyh9OtBmwaBgeOiEPpQ77mg5OyMg="
   },
   "contents": {
     "keyring": [

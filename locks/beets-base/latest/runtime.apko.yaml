@@ -19,6 +19,8 @@ contents:
   - tzdata
   - libstdc++
   - libgcc
+  - openssl-4.0-libcrypto=4.0.4-r6
+  - openssl-4.0-libssl=4.0.4-r6
 accounts:
   groups:
   - groupname: nonroot

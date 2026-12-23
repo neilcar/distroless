@@ -2,7 +2,7 @@
   "version": "v1",
   "config": {
     "name": "locks/roon-base/latest/runtime.apko.yaml",
-    "checksum": "sha256-pkPLoe6Ebgl/e20jg0qgiqBojhaFiXVGGBhf60X69ZM="
+    "checksum": "sha256-ZP0mjvlj5zy+HftN/5vbbUXr3iZedTeAgXA6bbMbB1s="
   },
   "contents": {
     "keyring": [
@@ -366,25 +366,6 @@
         "checksum": "Q1WMTW5EOQhBR1ZKp3QRl/u3yyMIo="
       },
       {
-        "name": "openssl-provider-legacy-allowed",
-        "url": "https://packages.wolfi.dev/os/x86_64/openssl-provider-legacy-allowed-4.1.1-r1.apk",
-        "version": "4.1.1-r1",
-        "architecture": "x86_64",
-        "signature": {
-          "range": "",
-          "checksum": ""
-        },
-        "control": {
-          "range": "bytes=0-17454",
-          "checksum": "sha1-ymOby+K9RuPqREadHaZbmivjQTU="
-        },
-        "data": {
-          "range": "bytes=17455-373649",
-          "checksum": "sha256-4c+pgi4BUgTiKP7FWN9CEGVx1AEqcnUXMBZrDiIDSZE="
-        },
-        "checksum": "Q1ymOby+K9RuPqREadHaZbmivjQTU="
-      },
-      {
         "name": "wolfi-openssl-cbom",
         "url": "https://packages.wolfi.dev/os/x86_64/wolfi-openssl-cbom-1-r0.apk",
         "version": "1-r0",
@@ -402,6 +383,25 @@
           "checksum": "sha256-DgOMRtk3oKf0IDmrDSGImzCyKbBquGNP2/DBXZaBXUQ="
         },
         "checksum": "Q1E4Zw2alPpKZqEHDiyWb+QDzOBCA="
+      },
+      {
+        "name": "openssl-provider-legacy-allowed",
+        "url": "https://packages.wolfi.dev/os/x86_64/openssl-provider-legacy-allowed-4.1.1-r1.apk",
+        "version": "4.1.1-r1",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "",
+          "checksum": ""
+        },
+        "control": {
+          "range": "bytes=0-17454",
+          "checksum": "sha1-ymOby+K9RuPqREadHaZbmivjQTU="
+        },
+        "data": {
+          "range": "bytes=17455-373649",
+          "checksum": "sha256-4c+pgi4BUgTiKP7FWN9CEGVx1AEqcnUXMBZrDiIDSZE="
+        },
+        "checksum": "Q1ymOby+K9RuPqREadHaZbmivjQTU="
       },
       {
         "name": "libbrotlienc1",
@@ -936,25 +936,6 @@
         "checksum": "Q1so6uCKyEb7u+03OQmGqNsso1m1Y="
       },
       {
-        "name": "openssl-provider-legacy-allowed",
-        "url": "https://packages.wolfi.dev/os/aarch64/openssl-provider-legacy-allowed-4.1.1-r1.apk",
-        "version": "4.1.1-r1",
-        "architecture": "aarch64",
-        "signature": {
-          "range": "",
-          "checksum": ""
-        },
-        "control": {
-          "range": "bytes=0-17490",
-          "checksum": "sha1-EKQSst7qolTsftHOcvI2z29Ikks="
-        },
-        "data": {
-          "range": "bytes=17491-394096",
-          "checksum": "sha256-by8TWDD/dmz3qaT9L5JNT6DWKO4sfqDzj1Be0n5XhJY="
-        },
-        "checksum": "Q1EKQSst7qolTsftHOcvI2z29Ikks="
-      },
-      {
         "name": "wolfi-openssl-cbom",
         "url": "https://packages.wolfi.dev/os/aarch64/wolfi-openssl-cbom-1-r0.apk",
         "version": "1-r0",
@@ -972,6 +953,25 @@
           "checksum": "sha256-+hbXgxtgO0in3TlXoXs0EYMZEBnKGEL2gulw3jg7LSs="
         },
         "checksum": "Q1Yk0uNxobE5e8qe4IqKhPd+IroLU="
+      },
+      {
+        "name": "openssl-provider-legacy-allowed",
+        "url": "https://packages.wolfi.dev/os/aarch64/openssl-provider-legacy-allowed-4.1.1-r1.apk",
+        "version": "4.1.1-r1",
+        "architecture": "aarch64",
+        "signature": {
+          "range": "",
+          "checksum": ""
+        },
+        "control": {
+          "range": "bytes=0-17490",
+          "checksum": "sha1-EKQSst7qolTsftHOcvI2z29Ikks="
+        },
+        "data": {
+          "range": "bytes=17491-394096",
+          "checksum": "sha256-by8TWDD/dmz3qaT9L5JNT6DWKO4sfqDzj1Be0n5XhJY="
+        },
+        "checksum": "Q1EKQSst7qolTsftHOcvI2z29Ikks="
       },
       {
         "name": "libbrotlienc1",

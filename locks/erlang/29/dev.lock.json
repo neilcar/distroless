@@ -2,7 +2,7 @@
   "version": "v1",
   "config": {
     "name": "locks/erlang/29/dev.apko.yaml",
-    "checksum": "sha256-EShZf1277fDNlnF5vdtS5Z0wLbaZGakVbDDMW5fgMaI="
+    "checksum": "sha256-7y2HbMt82LQpuGYB8bqg0170IHFOk64GpVWb+WG1tSw="
   },
   "contents": {
     "keyring": [
@@ -845,6 +845,44 @@
         "checksum": "Q1FR3jd6vPtJYNICVp0Xi73Dxdhe0="
       },
       {
+        "name": "PQC-RFC-10024",
+        "url": "https://packages.wolfi.dev/os/x86_64/PQC-RFC-10024-1-r0.apk",
+        "version": "1-r0",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "",
+          "checksum": ""
+        },
+        "control": {
+          "range": "bytes=0-1167",
+          "checksum": "sha1-WosDjTKP9tpzyALkwzapBfYWCII="
+        },
+        "data": {
+          "range": "bytes=1168-2538",
+          "checksum": "sha256-DMh5qkLoeZ9c1Ug347+NS/S91VY8+MCZni1zFuiNglw="
+        },
+        "checksum": "Q1WosDjTKP9tpzyALkwzapBfYWCII="
+      },
+      {
+        "name": "openssl-4.0-libssl",
+        "url": "https://packages.wolfi.dev/os/x86_64/openssl-4.0-libssl-4.0.4-r6.apk",
+        "version": "4.0.4-r6",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "",
+          "checksum": ""
+        },
+        "control": {
+          "range": "bytes=0-39423",
+          "checksum": "sha1-ALxpzkgUlIEyAPXj/qqle4zMpyQ="
+        },
+        "data": {
+          "range": "bytes=39424-596320",
+          "checksum": "sha256-5Hyme576jQ720Ny+HmrUMWdBTmuaWCfIa2xFX1soBYk="
+        },
+        "checksum": "Q1ALxpzkgUlIEyAPXj/qqle4zMpyQ="
+      },
+      {
         "name": "libunistring",
         "url": "https://packages.wolfi.dev/os/x86_64/libunistring-1.5-r1.apk",
         "version": "1.5-r1",
@@ -1014,44 +1052,6 @@
           "checksum": "sha256-Yl6PdRHDaEU7fetw+4psiGB7hjFaLDJOHSzIVwzHFuM="
         },
         "checksum": "Q1rh9HGdPy3nJW++aq0OyVHHKI06M="
-      },
-      {
-        "name": "PQC-RFC-10024",
-        "url": "https://packages.wolfi.dev/os/x86_64/PQC-RFC-10024-1-r0.apk",
-        "version": "1-r0",
-        "architecture": "x86_64",
-        "signature": {
-          "range": "",
-          "checksum": ""
-        },
-        "control": {
-          "range": "bytes=0-1167",
-          "checksum": "sha1-WosDjTKP9tpzyALkwzapBfYWCII="
-        },
-        "data": {
-          "range": "bytes=1168-2538",
-          "checksum": "sha256-DMh5qkLoeZ9c1Ug347+NS/S91VY8+MCZni1zFuiNglw="
-        },
-        "checksum": "Q1WosDjTKP9tpzyALkwzapBfYWCII="
-      },
-      {
-        "name": "openssl-4.0-libssl",
-        "url": "https://packages.wolfi.dev/os/x86_64/openssl-4.0-libssl-4.0.4-r6.apk",
-        "version": "4.0.4-r6",
-        "architecture": "x86_64",
-        "signature": {
-          "range": "",
-          "checksum": ""
-        },
-        "control": {
-          "range": "bytes=0-39423",
-          "checksum": "sha1-ALxpzkgUlIEyAPXj/qqle4zMpyQ="
-        },
-        "data": {
-          "range": "bytes=39424-596320",
-          "checksum": "sha256-5Hyme576jQ720Ny+HmrUMWdBTmuaWCfIa2xFX1soBYk="
-        },
-        "checksum": "Q1ALxpzkgUlIEyAPXj/qqle4zMpyQ="
       },
       {
         "name": "libldap-2.7",
@@ -2137,6 +2137,44 @@
         "checksum": "Q1tIDjUEwsICqy4L9nbkBBTCrtBrg="
       },
       {
+        "name": "PQC-RFC-10024",
+        "url": "https://packages.wolfi.dev/os/aarch64/PQC-RFC-10024-1-r0.apk",
+        "version": "1-r0",
+        "architecture": "aarch64",
+        "signature": {
+          "range": "",
+          "checksum": ""
+        },
+        "control": {
+          "range": "bytes=0-1198",
+          "checksum": "sha1-NkKkMORuifSc2UKszLEMvGJaP3o="
+        },
+        "data": {
+          "range": "bytes=1199-2570",
+          "checksum": "sha256-7SHci+w8/XCwrH7tggQpsuGISRp8V4gbwKf/ztSsMTY="
+        },
+        "checksum": "Q1NkKkMORuifSc2UKszLEMvGJaP3o="
+      },
+      {
+        "name": "openssl-4.0-libssl",
+        "url": "https://packages.wolfi.dev/os/aarch64/openssl-4.0-libssl-4.0.4-r6.apk",
+        "version": "4.0.4-r6",
+        "architecture": "aarch64",
+        "signature": {
+          "range": "",
+          "checksum": ""
+        },
+        "control": {
+          "range": "bytes=0-39465",
+          "checksum": "sha1-IfWeCoks+/1GcEss0mOnmMKfwN8="
+        },
+        "data": {
+          "range": "bytes=39466-556489",
+          "checksum": "sha256-P8PVcqKeoN0ji757wBFr/y/SLugKBYHC/+km99FDmtU="
+        },
+        "checksum": "Q1IfWeCoks+/1GcEss0mOnmMKfwN8="
+      },
+      {
         "name": "libunistring",
         "url": "https://packages.wolfi.dev/os/aarch64/libunistring-1.5-r1.apk",
         "version": "1.5-r1",
@@ -2306,44 +2344,6 @@
           "checksum": "sha256-DGwVgli/1HC+CeL8zVhf0Rc7VJdqEqqxlWTaS+4Aa5I="
         },
         "checksum": "Q1KCso8E3ZUpQJKS4geI+6E6czvZU="
-      },
-      {
-        "name": "PQC-RFC-10024",
-        "url": "https://packages.wolfi.dev/os/aarch64/PQC-RFC-10024-1-r0.apk",
-        "version": "1-r0",
-        "architecture": "aarch64",
-        "signature": {
-          "range": "",
-          "checksum": ""
-        },
-        "control": {
-          "range": "bytes=0-1198",
-          "checksum": "sha1-NkKkMORuifSc2UKszLEMvGJaP3o="
-        },
-        "data": {
-          "range": "bytes=1199-2570",
-          "checksum": "sha256-7SHci+w8/XCwrH7tggQpsuGISRp8V4gbwKf/ztSsMTY="
-        },
-        "checksum": "Q1NkKkMORuifSc2UKszLEMvGJaP3o="
-      },
-      {
-        "name": "openssl-4.0-libssl",
-        "url": "https://packages.wolfi.dev/os/aarch64/openssl-4.0-libssl-4.0.4-r6.apk",
-        "version": "4.0.4-r6",
-        "architecture": "aarch64",
-        "signature": {
-          "range": "",
-          "checksum": ""
-        },
-        "control": {
-          "range": "bytes=0-39465",
-          "checksum": "sha1-IfWeCoks+/1GcEss0mOnmMKfwN8="
-        },
-        "data": {
-          "range": "bytes=39466-556489",
-          "checksum": "sha256-P8PVcqKeoN0ji757wBFr/y/SLugKBYHC/+km99FDmtU="
-        },
-        "checksum": "Q1IfWeCoks+/1GcEss0mOnmMKfwN8="
       },
       {
         "name": "libldap-2.7",

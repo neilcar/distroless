@@ -12,6 +12,8 @@ contents:
   - valkey-9.0=9.0.4-r0
   - valkey-9.0-cli
   - distroless-no-libc-utils
+  - openssl-4.0-libcrypto=4.0.4-r6
+  - openssl-4.0-libssl=4.0.4-r6
 accounts:
   groups:
   - groupname: nonroot

@@ -32,6 +32,9 @@ contents:
   - pkgconf
   - coreutils
   - findutils
+  - openssl-4.0-dev=4.0.4-r6
+  - openssl-4.0-libcrypto=4.0.4-r6
+  - openssl-4.0-libssl=4.0.4-r6
   - python-3.12-base=3.12.16-r3
 accounts:
   groups:
