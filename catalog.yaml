@@ -712,19 +712,20 @@ images:
       PYTHONUNBUFFERED: "1"
     paths:
       - {path: /tmp, type: directory, permissions: 01777, uid: 0, gid: 0}
-    # Not a Wolfi package: the yt-dlp release binary, the same version and sha256 as photoprism-base.
+    # Not a Wolfi package: the yt-dlp release binary. Newer than photoprism-base's: YouTube's n challenge
+    # needs a current yt-dlp-ejs, which the binary bundles (2026.12.12 has 0.9.0).
     vendor:
       - name: yt-dlp
-        version: 2026.10.21
+        version: 2026.12.12
         kind: binary
         prefix: /opt/yt-dlp
         files:
           x86_64:
-            url: https://github.com/yt-dlp/yt-dlp/releases/download/2026.10.21/yt-dlp_linux
-            sha256: d8bd33fca9d5b23bd5b9952b3fca36db5c46331933fda9f598a3da14ce2c243f
+            url: https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_linux
+            sha256: 57fb976d662123be366065e364f0f4a8924007c2988c7b1ca3b309201333cc7a
           aarch64:
-            url: https://github.com/yt-dlp/yt-dlp/releases/download/2026.10.21/yt-dlp_linux_aarch64
-            sha256: e137c2171b0b8ef648e6136e86aa70c65923e93e434f01c93901d64744b190aa
+            url: https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.12/yt-dlp_linux_aarch64
+            sha256: 13bfe554bc33a4c476a57f95484ddc3003a67d57381002ce2193005b84cbb81a
         launchers: [yt-dlp]
 
   runner-base:
