@@ -580,22 +580,22 @@
       },
       {
         "name": "npm-12",
-        "url": "https://packages.wolfi.dev/os/x86_64/npm-12-12.2.3-r5.apk",
-        "version": "12.2.3-r5",
+        "url": "https://packages.wolfi.dev/os/x86_64/npm-12-12.2.3-r6.apk",
+        "version": "12.2.3-r6",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-22815",
-          "checksum": "sha1-T/SrE8gAuy2JnxBAYm6gonsfj80="
+          "range": "bytes=0-22864",
+          "checksum": "sha1-dWinDCFOeuJwTH7mFcMvL1WkjU4="
         },
         "data": {
-          "range": "bytes=22816-2047617",
-          "checksum": "sha256-fupy1mlQ9+Dve25Whv+3/DblyWil3J9+eYn5sx41m8U="
+          "range": "bytes=22865-2045693",
+          "checksum": "sha256-25IIJQPLsR5hNTZhpx3bHoTxQKu9qzMu6lZ6LmVo98o="
         },
-        "checksum": "Q1T/SrE8gAuy2JnxBAYm6gonsfj80="
+        "checksum": "Q1dWinDCFOeuJwTH7mFcMvL1WkjU4="
       },
       {
         "name": "openssl-3.6-libcrypto",
@@ -979,22 +979,22 @@
       },
       {
         "name": "uv",
-        "url": "https://packages.wolfi.dev/os/x86_64/uv-0.14.0-r0.apk",
-        "version": "0.14.0-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/uv-0.14.0-r1.apk",
+        "version": "0.14.0-r1",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-21452",
-          "checksum": "sha1-L2/Qj2mzUS2+jEv+tTUFkfMMjiI="
+          "range": "bytes=0-21472",
+          "checksum": "sha1-X7BAl9dHIqR3/jSGHji+deawspQ="
         },
         "data": {
-          "range": "bytes=21453-20260990",
-          "checksum": "sha256-W3mpdPBMJVq7x8pOhvlMY5Z5nbTpkxQkOD4IGtG8ssY="
+          "range": "bytes=21473-20274422",
+          "checksum": "sha256-FIdFTST71DD3ey83fAnvFggdBkVvRgCd+u9HkjV2kcY="
         },
-        "checksum": "Q1L2/Qj2mzUS2+jEv+tTUFkfMMjiI="
+        "checksum": "Q1X7BAl9dHIqR3/jSGHji+deawspQ="
       },
       {
         "name": "wolfi-baselayout",
@@ -1549,22 +1549,22 @@
       },
       {
         "name": "npm-12",
-        "url": "https://packages.wolfi.dev/os/aarch64/npm-12-12.2.3-r5.apk",
-        "version": "12.2.3-r5",
+        "url": "https://packages.wolfi.dev/os/aarch64/npm-12-12.2.3-r6.apk",
+        "version": "12.2.3-r6",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-22845",
-          "checksum": "sha1-lM06BLHNnNityMU7B6oZabN2Rmw="
+          "range": "bytes=0-22890",
+          "checksum": "sha1-/3kbCRMYig62OzXA2sJA6h6gLfk="
         },
         "data": {
-          "range": "bytes=22846-2047637",
-          "checksum": "sha256-+MVpIjTWZtpY94LCMeEASQUg4NL7p8YOgEqfInlaMS4="
+          "range": "bytes=22891-2045713",
+          "checksum": "sha256-wnmsxfDngNcmi4HDbQNWl/kifmetVYeRCa3K1lIQtwo="
         },
-        "checksum": "Q1lM06BLHNnNityMU7B6oZabN2Rmw="
+        "checksum": "Q1/3kbCRMYig62OzXA2sJA6h6gLfk="
       },
       {
         "name": "openssl-3.6-libcrypto",
@@ -1948,22 +1948,22 @@
       },
       {
         "name": "uv",
-        "url": "https://packages.wolfi.dev/os/aarch64/uv-0.14.0-r0.apk",
-        "version": "0.14.0-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/uv-0.14.0-r1.apk",
+        "version": "0.14.0-r1",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-21475",
-          "checksum": "sha1-QxggIWohKyw84IeEGrk5H8H8mmo="
+          "range": "bytes=0-21497",
+          "checksum": "sha1-MMCL685g2TCYSfkEWKDteTzsiko="
         },
         "data": {
-          "range": "bytes=21476-19087768",
-          "checksum": "sha256-Elb3KOlNS2QNYs3Wgi1AoNqyr13TLr76xxBvXk85zDM="
+          "range": "bytes=21498-19067450",
+          "checksum": "sha256-saRkB5JPP+WUE7rmIbInduGAQwSOAg2JpW7lKYhmtVc="
         },
-        "checksum": "Q1QxggIWohKyw84IeEGrk5H8H8mmo="
+        "checksum": "Q1MMCL685g2TCYSfkEWKDteTzsiko="
       }
     ]
   }

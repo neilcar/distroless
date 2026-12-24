@@ -846,22 +846,22 @@
       },
       {
         "name": "uv",
-        "url": "https://packages.wolfi.dev/os/x86_64/uv-0.14.0-r0.apk",
-        "version": "0.14.0-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/uv-0.14.0-r1.apk",
+        "version": "0.14.0-r1",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-21452",
-          "checksum": "sha1-L2/Qj2mzUS2+jEv+tTUFkfMMjiI="
+          "range": "bytes=0-21472",
+          "checksum": "sha1-X7BAl9dHIqR3/jSGHji+deawspQ="
         },
         "data": {
-          "range": "bytes=21453-20260990",
-          "checksum": "sha256-W3mpdPBMJVq7x8pOhvlMY5Z5nbTpkxQkOD4IGtG8ssY="
+          "range": "bytes=21473-20274422",
+          "checksum": "sha256-FIdFTST71DD3ey83fAnvFggdBkVvRgCd+u9HkjV2kcY="
         },
-        "checksum": "Q1L2/Qj2mzUS2+jEv+tTUFkfMMjiI="
+        "checksum": "Q1X7BAl9dHIqR3/jSGHji+deawspQ="
       },
       {
         "name": "wolfi-baselayout",
@@ -1682,22 +1682,22 @@
       },
       {
         "name": "uv",
-        "url": "https://packages.wolfi.dev/os/aarch64/uv-0.14.0-r0.apk",
-        "version": "0.14.0-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/uv-0.14.0-r1.apk",
+        "version": "0.14.0-r1",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-21475",
-          "checksum": "sha1-QxggIWohKyw84IeEGrk5H8H8mmo="
+          "range": "bytes=0-21497",
+          "checksum": "sha1-MMCL685g2TCYSfkEWKDteTzsiko="
         },
         "data": {
-          "range": "bytes=21476-19087768",
-          "checksum": "sha256-Elb3KOlNS2QNYs3Wgi1AoNqyr13TLr76xxBvXk85zDM="
+          "range": "bytes=21498-19067450",
+          "checksum": "sha256-saRkB5JPP+WUE7rmIbInduGAQwSOAg2JpW7lKYhmtVc="
         },
-        "checksum": "Q1QxggIWohKyw84IeEGrk5H8H8mmo="
+        "checksum": "Q1MMCL685g2TCYSfkEWKDteTzsiko="
       }
     ]
   }

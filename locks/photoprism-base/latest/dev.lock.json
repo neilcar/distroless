@@ -4261,25 +4261,6 @@
         "checksum": "Q14s1kJvRv3OdUm2ffoqifhasCQpI="
       },
       {
-        "name": "openexr",
-        "url": "https://packages.wolfi.dev/os/x86_64/openexr-3.4.15-r1.apk",
-        "version": "3.4.15-r1",
-        "architecture": "x86_64",
-        "signature": {
-          "range": "",
-          "checksum": ""
-        },
-        "control": {
-          "range": "bytes=0-8740",
-          "checksum": "sha1-6haVJSfDR3iBcl7DSrWCBps8uUA="
-        },
-        "data": {
-          "range": "bytes=8741-310620",
-          "checksum": "sha256-MM8+BHaCqXFGNFgMcWvSxOKApCRtMC0Yis1O+z/2Ze0="
-        },
-        "checksum": "Q16haVJSfDR3iBcl7DSrWCBps8uUA="
-      },
-      {
         "name": "openjph-dev",
         "url": "https://packages.wolfi.dev/os/x86_64/openjph-dev-0.31.0-r1.apk",
         "version": "0.31.0-r1",
@@ -4297,6 +4278,25 @@
           "checksum": "sha256-VOovVzsuCn3yy4jO7i+ZhafJ50MVgmYYzJF690WklIU="
         },
         "checksum": "Q1JAhBeZ19CSPfClMrqbc6Q3qANu4="
+      },
+      {
+        "name": "openexr",
+        "url": "https://packages.wolfi.dev/os/x86_64/openexr-3.4.15-r1.apk",
+        "version": "3.4.15-r1",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "",
+          "checksum": ""
+        },
+        "control": {
+          "range": "bytes=0-8740",
+          "checksum": "sha1-6haVJSfDR3iBcl7DSrWCBps8uUA="
+        },
+        "data": {
+          "range": "bytes=8741-310620",
+          "checksum": "sha256-MM8+BHaCqXFGNFgMcWvSxOKApCRtMC0Yis1O+z/2Ze0="
+        },
+        "checksum": "Q16haVJSfDR3iBcl7DSrWCBps8uUA="
       },
       {
         "name": "openexr-dev",
@@ -4509,22 +4509,22 @@
       },
       {
         "name": "exiftool",
-        "url": "https://packages.wolfi.dev/os/x86_64/exiftool-13.70-r0.apk",
-        "version": "13.70-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/exiftool-13.71-r0.apk",
+        "version": "13.71-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16766",
-          "checksum": "sha1-HuogHsTpLfk24lbg0E1p5nD3kFg="
+          "range": "bytes=0-16776",
+          "checksum": "sha1-9uy0sGsKNR8Vgs9xnKrgAIFmE+I="
         },
         "data": {
-          "range": "bytes=16767-6078747",
-          "checksum": "sha256-Pw7zsqA7C1E+CvQZoKrrxByaTETYvDuo8wkRg70A138="
+          "range": "bytes=16777-6080237",
+          "checksum": "sha256-FXoEKP9YyAEko5sM2INMr3kJTKCrns+53cMm1zd35SM="
         },
-        "checksum": "Q1HuogHsTpLfk24lbg0E1p5nD3kFg="
+        "checksum": "Q19uy0sGsKNR8Vgs9xnKrgAIFmE+I="
       },
       {
         "name": "ffmpeg-9.1-libavutil61",
@@ -4832,22 +4832,22 @@
       },
       {
         "name": "libsodium",
-        "url": "https://packages.wolfi.dev/os/x86_64/libsodium-1.0.23-r0.apk",
-        "version": "1.0.23-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/libsodium-1.0.23-r1.apk",
+        "version": "1.0.23-r1",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-20337",
-          "checksum": "sha1-5zuYjeadkMGps4TShSclZSeqh2M="
+          "range": "bytes=0-21141",
+          "checksum": "sha1-0kN22FypoteSsAnsmIqPfe/EZfM="
         },
         "data": {
-          "range": "bytes=20338-373631",
-          "checksum": "sha256-LufGF9k/guRAaH8szaKsszNU07HM3U5YKTXjxM2/Rl4="
+          "range": "bytes=21142-374431",
+          "checksum": "sha256-2U8nXfHkiBF1ITKIMEs5HLvw2E+TM2wIkU4zB0kZQq8="
         },
-        "checksum": "Q15zuYjeadkMGps4TShSclZSeqh2M="
+        "checksum": "Q10kN22FypoteSsAnsmIqPfe/EZfM="
       },
       {
         "name": "zeromq",
@@ -5706,22 +5706,22 @@
       },
       {
         "name": "npm-12",
-        "url": "https://packages.wolfi.dev/os/x86_64/npm-12-12.2.3-r5.apk",
-        "version": "12.2.3-r5",
+        "url": "https://packages.wolfi.dev/os/x86_64/npm-12-12.2.3-r6.apk",
+        "version": "12.2.3-r6",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-22815",
-          "checksum": "sha1-T/SrE8gAuy2JnxBAYm6gonsfj80="
+          "range": "bytes=0-22864",
+          "checksum": "sha1-dWinDCFOeuJwTH7mFcMvL1WkjU4="
         },
         "data": {
-          "range": "bytes=22816-2047617",
-          "checksum": "sha256-fupy1mlQ9+Dve25Whv+3/DblyWil3J9+eYn5sx41m8U="
+          "range": "bytes=22865-2045693",
+          "checksum": "sha256-25IIJQPLsR5hNTZhpx3bHoTxQKu9qzMu6lZ6LmVo98o="
         },
-        "checksum": "Q1T/SrE8gAuy2JnxBAYm6gonsfj80="
+        "checksum": "Q1dWinDCFOeuJwTH7mFcMvL1WkjU4="
       },
       {
         "name": "libpkgconf8",
@@ -10132,25 +10132,6 @@
         "checksum": "Q142w/4LlQkBEqOeUFLd9HhSwyNlI="
       },
       {
-        "name": "openexr",
-        "url": "https://packages.wolfi.dev/os/aarch64/openexr-3.4.15-r1.apk",
-        "version": "3.4.15-r1",
-        "architecture": "aarch64",
-        "signature": {
-          "range": "",
-          "checksum": ""
-        },
-        "control": {
-          "range": "bytes=0-8765",
-          "checksum": "sha1-vCzyD4yEJ25+fe9XuHFHUZKlYgc="
-        },
-        "data": {
-          "range": "bytes=8766-296952",
-          "checksum": "sha256-G5mDqv67ubqFqrppZfmJvS6G7Smcmvqw582sDsJFySQ="
-        },
-        "checksum": "Q1vCzyD4yEJ25+fe9XuHFHUZKlYgc="
-      },
-      {
         "name": "openjph-dev",
         "url": "https://packages.wolfi.dev/os/aarch64/openjph-dev-0.31.0-r1.apk",
         "version": "0.31.0-r1",
@@ -10168,6 +10149,25 @@
           "checksum": "sha256-U7xgIkxapcBmokUAaLlxXZdcE+DGr5PJMDl4hnv3BC0="
         },
         "checksum": "Q1xM3AgLYLpJAJapgODVaIu1a9rUw="
+      },
+      {
+        "name": "openexr",
+        "url": "https://packages.wolfi.dev/os/aarch64/openexr-3.4.15-r1.apk",
+        "version": "3.4.15-r1",
+        "architecture": "aarch64",
+        "signature": {
+          "range": "",
+          "checksum": ""
+        },
+        "control": {
+          "range": "bytes=0-8765",
+          "checksum": "sha1-vCzyD4yEJ25+fe9XuHFHUZKlYgc="
+        },
+        "data": {
+          "range": "bytes=8766-296952",
+          "checksum": "sha256-G5mDqv67ubqFqrppZfmJvS6G7Smcmvqw582sDsJFySQ="
+        },
+        "checksum": "Q1vCzyD4yEJ25+fe9XuHFHUZKlYgc="
       },
       {
         "name": "openexr-dev",
@@ -10380,22 +10380,22 @@
       },
       {
         "name": "exiftool",
-        "url": "https://packages.wolfi.dev/os/aarch64/exiftool-13.70-r0.apk",
-        "version": "13.70-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/exiftool-13.71-r0.apk",
+        "version": "13.71-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16798",
-          "checksum": "sha1-j3bqqOyAcA9frjeMdetLCOSomA0="
+          "range": "bytes=0-16809",
+          "checksum": "sha1-GsWsSjjZh6GzFm8pxSbotpWOmJA="
         },
         "data": {
-          "range": "bytes=16799-6078781",
-          "checksum": "sha256-SBwTWB7dnapx9EYzOtQNh4ddBaTg8UxCMZ7F9XcXX5E="
+          "range": "bytes=16810-6080269",
+          "checksum": "sha256-6X0tEwSDtA8oRfDReaC2/2rjvCFQXjKR8q2gDoiyO1w="
         },
-        "checksum": "Q1j3bqqOyAcA9frjeMdetLCOSomA0="
+        "checksum": "Q1GsWsSjjZh6GzFm8pxSbotpWOmJA="
       },
       {
         "name": "ffmpeg-9.1-libavutil61",
@@ -10703,22 +10703,22 @@
       },
       {
         "name": "libsodium",
-        "url": "https://packages.wolfi.dev/os/aarch64/libsodium-1.0.23-r0.apk",
-        "version": "1.0.23-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/libsodium-1.0.23-r1.apk",
+        "version": "1.0.23-r1",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-20379",
-          "checksum": "sha1-M1NmFMNX3a7r1ed/yScCBiV5MlI="
+          "range": "bytes=0-21170",
+          "checksum": "sha1-QBRd4TAQp5cIM3qpZ05YtbRwolA="
         },
         "data": {
-          "range": "bytes=20380-317141",
-          "checksum": "sha256-Bxke+rz5WXQTmqzYdd/D96sE9S7Bx818O/Oul9ASFJA="
+          "range": "bytes=21171-317931",
+          "checksum": "sha256-8ute3CJsk1YOz3ctere3MY5U1fQa+/AfsyTk5qLbFKk="
         },
-        "checksum": "Q1M1NmFMNX3a7r1ed/yScCBiV5MlI="
+        "checksum": "Q1QBRd4TAQp5cIM3qpZ05YtbRwolA="
       },
       {
         "name": "zeromq",
@@ -11558,22 +11558,22 @@
       },
       {
         "name": "npm-12",
-        "url": "https://packages.wolfi.dev/os/aarch64/npm-12-12.2.3-r5.apk",
-        "version": "12.2.3-r5",
+        "url": "https://packages.wolfi.dev/os/aarch64/npm-12-12.2.3-r6.apk",
+        "version": "12.2.3-r6",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-22845",
-          "checksum": "sha1-lM06BLHNnNityMU7B6oZabN2Rmw="
+          "range": "bytes=0-22890",
+          "checksum": "sha1-/3kbCRMYig62OzXA2sJA6h6gLfk="
         },
         "data": {
-          "range": "bytes=22846-2047637",
-          "checksum": "sha256-+MVpIjTWZtpY94LCMeEASQUg4NL7p8YOgEqfInlaMS4="
+          "range": "bytes=22891-2045713",
+          "checksum": "sha256-wnmsxfDngNcmi4HDbQNWl/kifmetVYeRCa3K1lIQtwo="
         },
-        "checksum": "Q1lM06BLHNnNityMU7B6oZabN2Rmw="
+        "checksum": "Q1/3kbCRMYig62OzXA2sJA6h6gLfk="
       },
       {
         "name": "libpkgconf8",

@@ -675,22 +675,22 @@
       },
       {
         "name": "py3.12-pygments",
-        "url": "https://packages.wolfi.dev/os/x86_64/py3.12-pygments-2.21.0-r1.apk",
-        "version": "2.21.0-r1",
+        "url": "https://packages.wolfi.dev/os/x86_64/py3.12-pygments-2.21.1-r0.apk",
+        "version": "2.21.1-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18429",
-          "checksum": "sha1-XL6otkSuu5PcpCylRPUgoI7BTP8="
+          "range": "bytes=0-21318",
+          "checksum": "sha1-MQGV5bZR7h/4q17ZtH/65QWGZ6Q="
         },
         "data": {
-          "range": "bytes=18430-2898005",
-          "checksum": "sha256-8L20pLyz2ZdqhCZ7Xcu2h8Q5usZCFjuhtI/BsMfdP7w="
+          "range": "bytes=21319-2908763",
+          "checksum": "sha256-EzO3tzvhnwnlAasFJwsVxjAAsbRHXxdrsbkvIVRZJ1k="
         },
-        "checksum": "Q1XL6otkSuu5PcpCylRPUgoI7BTP8="
+        "checksum": "Q1MQGV5bZR7h/4q17ZtH/65QWGZ6Q="
       },
       {
         "name": "libgfortran",
@@ -2594,22 +2594,22 @@
       },
       {
         "name": "py3.12-pygments",
-        "url": "https://packages.wolfi.dev/os/aarch64/py3.12-pygments-2.21.0-r1.apk",
-        "version": "2.21.0-r1",
+        "url": "https://packages.wolfi.dev/os/aarch64/py3.12-pygments-2.21.1-r0.apk",
+        "version": "2.21.1-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18456",
-          "checksum": "sha1-yVNsUcV/W8v8Pd63InS0t0Wouq4="
+          "range": "bytes=0-21352",
+          "checksum": "sha1-6fSbBRCN43E8qgrJ9ayr3ofYIIU="
         },
         "data": {
-          "range": "bytes=18457-2898030",
-          "checksum": "sha256-Zp2bbgxbBW7kIOomsWozHgGRcz3/URJK9BGjw8g6lZk="
+          "range": "bytes=21353-2908795",
+          "checksum": "sha256-ZZirsimpQw46x5Dp3i08L/pW3Ir1PuzQ72yEGscswwU="
         },
-        "checksum": "Q1yVNsUcV/W8v8Pd63InS0t0Wouq4="
+        "checksum": "Q16fSbBRCN43E8qgrJ9ayr3ofYIIU="
       },
       {
         "name": "libgfortran",
