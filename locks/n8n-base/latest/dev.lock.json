@@ -2248,22 +2248,22 @@
       },
       {
         "name": "liblz4-1",
-        "url": "https://packages.wolfi.dev/os/x86_64/liblz4-1-1.11.1-r0.apk",
-        "version": "1.11.1-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/liblz4-1-1.12.0-r0.apk",
+        "version": "1.12.0-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-15251",
-          "checksum": "sha1-m5D5G1A1EpbcD/EEB7KWxb5jFGQ="
+          "range": "bytes=0-18297",
+          "checksum": "sha1-9HTVR1bqxsByPPArZqYb8E5KoaQ="
         },
         "data": {
-          "range": "bytes=15252-177898",
-          "checksum": "sha256-T+7bhy5ZaTaWMZOnYdZcibFU4rF0T8fIgpc7phAngmQ="
+          "range": "bytes=18298-218654",
+          "checksum": "sha256-I5xJrlOWEjHXDEmc74qZDUYqMWLyJ3PDqjkVKxk+iVA="
         },
-        "checksum": "Q1m5D5G1A1EpbcD/EEB7KWxb5jFGQ="
+        "checksum": "Q19HTVR1bqxsByPPArZqYb8E5KoaQ="
       },
       {
         "name": "gdbm",
@@ -2666,22 +2666,22 @@
       },
       {
         "name": "lz4-dev",
-        "url": "https://packages.wolfi.dev/os/x86_64/lz4-dev-1.11.1-r0.apk",
-        "version": "1.11.1-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/lz4-dev-1.12.0-r0.apk",
+        "version": "1.12.0-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-15237",
-          "checksum": "sha1-HCCpXLuxWJIiGPZhKP806FfR7fA="
+          "range": "bytes=0-18283",
+          "checksum": "sha1-QcxwmAMILTg9QZV8wrj1sdu3Aoo="
         },
         "data": {
-          "range": "bytes=15238-56015",
-          "checksum": "sha256-FUY9Fj/h5Ls+9mQsiLh5R8I2hayf1MK/NM0XPyCRe0E="
+          "range": "bytes=18284-61528",
+          "checksum": "sha256-dGsNJOzIqvGo2rjwCfBooT3YzH5H0YzdskOEvhCxvXA="
         },
-        "checksum": "Q1HCCpXLuxWJIiGPZhKP806FfR7fA="
+        "checksum": "Q1QcxwmAMILTg9QZV8wrj1sdu3Aoo="
       },
       {
         "name": "zstd-dev",
@@ -5877,22 +5877,22 @@
       },
       {
         "name": "liblz4-1",
-        "url": "https://packages.wolfi.dev/os/aarch64/liblz4-1-1.11.1-r0.apk",
-        "version": "1.11.1-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/liblz4-1-1.12.0-r0.apk",
+        "version": "1.12.0-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-15291",
-          "checksum": "sha1-RblGPHomcGXwCXAiX8Mha96QpVQ="
+          "range": "bytes=0-18341",
+          "checksum": "sha1-R+eZL5wF1cW91NO0pXK4Z3yNb5U="
         },
         "data": {
-          "range": "bytes=15292-176153",
-          "checksum": "sha256-xqArWWdFUf+OMyA7FmFGCeAfEgYxTSnR11zPDhwc/+0="
+          "range": "bytes=18342-215528",
+          "checksum": "sha256-8o2/kY5uwRVGsFSJiEyWe5/iATW8oTDmd9Y4h4+ca9o="
         },
-        "checksum": "Q1RblGPHomcGXwCXAiX8Mha96QpVQ="
+        "checksum": "Q1R+eZL5wF1cW91NO0pXK4Z3yNb5U="
       },
       {
         "name": "gdbm",
@@ -6295,22 +6295,22 @@
       },
       {
         "name": "lz4-dev",
-        "url": "https://packages.wolfi.dev/os/aarch64/lz4-dev-1.11.1-r0.apk",
-        "version": "1.11.1-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/lz4-dev-1.12.0-r0.apk",
+        "version": "1.12.0-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-15269",
-          "checksum": "sha1-cGiqfVXGPrU2QvKcwuB+aceIvas="
+          "range": "bytes=0-18317",
+          "checksum": "sha1-xqyUHogwxb7SmCYm6aNq06Ea6IY="
         },
         "data": {
-          "range": "bytes=15270-56045",
-          "checksum": "sha256-XbLuF+gp3Xwulgej7w/TvXXdLqK0j16uZG+Oro2xAEs="
+          "range": "bytes=18318-61565",
+          "checksum": "sha256-vm71Iqawh4osngFMyTzNjTlSE54XGyk/nedS0+VQYTA="
         },
-        "checksum": "Q1cGiqfVXGPrU2QvKcwuB+aceIvas="
+        "checksum": "Q1xqyUHogwxb7SmCYm6aNq06Ea6IY="
       },
       {
         "name": "zstd-dev",

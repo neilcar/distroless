@@ -1606,22 +1606,22 @@
       },
       {
         "name": "db",
-        "url": "https://packages.wolfi.dev/os/x86_64/db-2026.12.21-r0.apk",
-        "version": "2026.12.21-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/db-2026.12.24-r0.apk",
+        "version": "2026.12.24-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16844",
-          "checksum": "sha1-ssDhdCyFqJZ51BF1N843cO2MMb4="
+          "range": "bytes=0-16853",
+          "checksum": "sha1-uUW79aQulOV9BpFVUo0bvgIaVPc="
         },
         "data": {
-          "range": "bytes=16845-987226",
-          "checksum": "sha256-ojOc27DIO5Zu5Jj+Bq9Pms5S/YTzQ4Ck81jheX1UkaY="
+          "range": "bytes=16854-987149",
+          "checksum": "sha256-1Tt5y7yniTJTnePurHvEVaUPZN6maJm8gaAzC+zIVD8="
         },
-        "checksum": "Q1ssDhdCyFqJZ51BF1N843cO2MMb4="
+        "checksum": "Q1uUW79aQulOV9BpFVUo0bvgIaVPc="
       },
       {
         "name": "iproute2",
@@ -2157,22 +2157,22 @@
       },
       {
         "name": "lz4",
-        "url": "https://packages.wolfi.dev/os/x86_64/lz4-1.11.1-r0.apk",
-        "version": "1.11.1-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/lz4-1.12.0-r0.apk",
+        "version": "1.12.0-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-15237",
-          "checksum": "sha1-PdKaKEGilwx7QOKFTUI+WPRnViE="
+          "range": "bytes=0-18284",
+          "checksum": "sha1-OSZOg4F18s4caIh7vPo5217Ucv4="
         },
         "data": {
-          "range": "bytes=15238-243957",
-          "checksum": "sha256-LOe0h4BoKg0v1ZoRbdMOUexEPyNnwjJjTk9ViaC9vO8="
+          "range": "bytes=18285-290938",
+          "checksum": "sha256-ecE/YYoTPN/jqVAjP5ypBA6GDodUrcGi8E9Iu2I7vpY="
         },
-        "checksum": "Q1PdKaKEGilwx7QOKFTUI+WPRnViE="
+        "checksum": "Q1OSZOg4F18s4caIh7vPo5217Ucv4="
       },
       {
         "name": "zstd",
@@ -3848,22 +3848,22 @@
       },
       {
         "name": "db",
-        "url": "https://packages.wolfi.dev/os/aarch64/db-2026.12.21-r0.apk",
-        "version": "2026.12.21-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/db-2026.12.24-r0.apk",
+        "version": "2026.12.24-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16877",
-          "checksum": "sha1-oZngVp8NDEAAi3MmP001SDQjpL8="
+          "range": "bytes=0-16883",
+          "checksum": "sha1-OEED9CvxzlUFZYh1TrQqE8Za5DU="
         },
         "data": {
-          "range": "bytes=16878-970749",
-          "checksum": "sha256-fR+zNoDUgmyKcZKHJ7Bfe0w+2v2HjItoUBx/V1bLgas="
+          "range": "bytes=16884-970382",
+          "checksum": "sha256-r20rxEplErpvAW/JWLJKqXpg3yJD8a5f28j5WA/9t3M="
         },
-        "checksum": "Q1oZngVp8NDEAAi3MmP001SDQjpL8="
+        "checksum": "Q1OEED9CvxzlUFZYh1TrQqE8Za5DU="
       },
       {
         "name": "iproute2",
@@ -4399,22 +4399,22 @@
       },
       {
         "name": "lz4",
-        "url": "https://packages.wolfi.dev/os/aarch64/lz4-1.11.1-r0.apk",
-        "version": "1.11.1-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/lz4-1.12.0-r0.apk",
+        "version": "1.12.0-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-15267",
-          "checksum": "sha1-gtGUDuplQj3otvvci4h37+dWoCI="
+          "range": "bytes=0-18313",
+          "checksum": "sha1-Z7ESsfjo8TK2dDMQI0HHEWVC8sU="
         },
         "data": {
-          "range": "bytes=15268-238507",
-          "checksum": "sha256-O+w99Z30A8vZ3hTkV6MqS/yAj+qn8NFRlwBE0TCwm6M="
+          "range": "bytes=18314-283176",
+          "checksum": "sha256-TKNvX4HvtU4bYA88D/XoPskRPQy+uB2e6+UDOEVoLBQ="
         },
-        "checksum": "Q1gtGUDuplQj3otvvci4h37+dWoCI="
+        "checksum": "Q1Z7ESsfjo8TK2dDMQI0HHEWVC8sU="
       },
       {
         "name": "zstd",
