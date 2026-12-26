@@ -464,6 +464,19 @@ const tz = new Intl.DateTimeFormat("en", {timeZone: "Europe/London"}).resolvedOp
 console.log(process.version.split(".")[0], tz, tls.rootCertificates.length > 0, typeof fetch);') \
       || fail "node check"
     [[ "$out" == "v26 Europe/London true function" ]] || fail "node printed: $out"
+    if [[ "$variant" == "prisma" ]]; then
+      # Prisma's debian-openssl-3.0.x engines load OpenSSL 3's libssl and libcrypto. Node has no dlopen of a
+      # plain library, but process.dlopen of a non-addon still has to load it first: "Module did not
+      # self-register" (or a missing init symbol) means it loaded; "cannot open shared object" means it is absent.
+      for lib in libssl.so.3 libcrypto.so.3; do
+        out=$(docker run --rm --read-only --user 1000:1000 --cap-drop ALL "$ref" -e '
+try { process.dlopen({exports: {}}, process.argv[1]); console.log("loaded"); }
+catch (e) { console.log(/cannot open shared object/.test(e.message) ? "missing: " + e.message : "loaded"); }' "/usr/lib/$lib" 2>&1) \
+          || fail "dlopen $lib: $out"
+        [[ "$out" == "loaded" ]] || fail "$lib: $out"
+      done
+    fi
+    has_file /bin/sh && fail "/bin/sh present in the $variant variant"
     ;;
   n8n-base)
     # Node 26 linked against Wolfi's libbrotli (>= 1.2.1: CVE-2026-111497), a Brotli round trip, tini

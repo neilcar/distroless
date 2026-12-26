@@ -1,0 +1,42 @@
+contents:
+  repositories:
+  - https://packages.wolfi.dev/os
+  keyring:
+  - https://packages.wolfi.dev/os/wolfi-signing.rsa.pub
+  packages:
+  - wolfi-baselayout
+  - ca-certificates-bundle
+  - tzdata
+  - nodejs-26=26.15.1-r0
+  - openssl-3.6-libssl
+  - libstdc++
+  - libgcc
+  - ca-certificates-bundle
+  - tzdata
+  - openssl-4.0-libcrypto=4.0.4-r6
+  - openssl-4.0-libssl=4.0.4-r6
+accounts:
+  groups:
+  - groupname: nonroot
+    gid: 65532
+  users:
+  - username: nonroot
+    uid: 65532
+    gid: 65532
+  run-as: '65532'
+archs:
+- x86_64
+- aarch64
+annotations:
+  org.opencontainers.image.source: https://github.com/neilcar/distroless
+  org.opencontainers.image.title: nodejs:26-prisma
+entrypoint:
+  command: /usr/bin/node
+environment:
+  NODE_ENV: production
+paths:
+- path: /tmp
+  type: directory
+  permissions: 1023
+  uid: 0
+  gid: 0

@@ -683,6 +683,12 @@ images:
       runtime:
         packages: ["{package}"]
         entrypoint: "/usr/bin/node"
+      # prisma (tags end in -prisma): the runtime plus OpenSSL 3's libssl, for Node apps that run Prisma's
+      # debian-openssl-3.0.x query and schema engines (they load libssl.so.3 and libcrypto.so.3; the runtime has
+      # only OpenSSL 4). neilcar/pyapps-image's Postiz.
+      prisma:
+        packages: ["{package}", "openssl-3.6-libssl", "libstdc++", "libgcc", "ca-certificates-bundle", "tzdata"]
+        entrypoint: "/usr/bin/node"
     environment:
       NODE_ENV: production
     paths:
