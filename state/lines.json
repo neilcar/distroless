@@ -105,8 +105,8 @@
     {
       "image": "rust",
       "name": "latest",
-      "package": "rust-1.100",
-      "version": "1.100.1-r1"
+      "package": "rust-1.101",
+      "version": "1.101.0-r0"
     },
     {
       "image": "cc",
@@ -148,7 +148,7 @@
       "image": "runner-base",
       "name": "latest",
       "package": "git",
-      "version": "2.98.0-r0"
+      "version": "2.98.0-r1"
     },
     {
       "image": "n8n-base",

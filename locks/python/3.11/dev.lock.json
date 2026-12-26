@@ -789,8 +789,8 @@
       },
       {
         "name": "uv",
-        "url": "https://packages.wolfi.dev/os/x86_64/uv-0.14.0-r1.apk",
-        "version": "0.14.0-r1",
+        "url": "https://packages.wolfi.dev/os/x86_64/uv-0.14.0-r2.apk",
+        "version": "0.14.0-r2",
         "architecture": "x86_64",
         "signature": {
           "range": "",
@@ -798,13 +798,13 @@
         },
         "control": {
           "range": "bytes=0-21472",
-          "checksum": "sha1-X7BAl9dHIqR3/jSGHji+deawspQ="
+          "checksum": "sha1-Ac1omECFVsZtdRZb10lxQuqI98Q="
         },
         "data": {
-          "range": "bytes=21473-20274422",
-          "checksum": "sha256-FIdFTST71DD3ey83fAnvFggdBkVvRgCd+u9HkjV2kcY="
+          "range": "bytes=21473-20067150",
+          "checksum": "sha256-uSA4OPt2+aV8/2KRChQDlCl13Mv5Lu588P2hEq3ZDEQ="
         },
-        "checksum": "Q1X7BAl9dHIqR3/jSGHji+deawspQ="
+        "checksum": "Q1Ac1omECFVsZtdRZb10lxQuqI98Q="
       },
       {
         "name": "wolfi-baselayout",
@@ -1568,22 +1568,22 @@
       },
       {
         "name": "uv",
-        "url": "https://packages.wolfi.dev/os/aarch64/uv-0.14.0-r1.apk",
-        "version": "0.14.0-r1",
+        "url": "https://packages.wolfi.dev/os/aarch64/uv-0.14.0-r2.apk",
+        "version": "0.14.0-r2",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-21497",
-          "checksum": "sha1-MMCL685g2TCYSfkEWKDteTzsiko="
+          "range": "bytes=0-21498",
+          "checksum": "sha1-xEV/S6VdeDMGMH028xmRg6zkDhM="
         },
         "data": {
-          "range": "bytes=21498-19067450",
-          "checksum": "sha256-saRkB5JPP+WUE7rmIbInduGAQwSOAg2JpW7lKYhmtVc="
+          "range": "bytes=21499-18938140",
+          "checksum": "sha256-Mb05rA9WlvGCwU6/9IIhotg8fEXdMQHLYbMhqtAZYDw="
         },
-        "checksum": "Q1MMCL685g2TCYSfkEWKDteTzsiko="
+        "checksum": "Q1xEV/S6VdeDMGMH028xmRg6zkDhM="
       }
     ]
   }

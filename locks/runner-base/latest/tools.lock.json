@@ -2,7 +2,7 @@
   "version": "v1",
   "config": {
     "name": "locks/runner-base/latest/tools.apko.yaml",
-    "checksum": "sha256-oenEG3wdHSShLUoEL8tBvhYPLr47mIcgeSpirE0iP70="
+    "checksum": "sha256-f4X/KyY41Za1CU3vhY6hXtfVnaU+llOWgC9rHSVN6D0="
   },
   "contents": {
     "keyring": [
@@ -1606,22 +1606,22 @@
       },
       {
         "name": "git",
-        "url": "https://packages.wolfi.dev/os/x86_64/git-2.98.0-r0.apk",
-        "version": "2.98.0-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/git-2.98.0-r1.apk",
+        "version": "2.98.0-r1",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-22995",
-          "checksum": "sha1-b8IDP3lqj7dFTlnPilwljJeduhg="
+          "range": "bytes=0-22997",
+          "checksum": "sha1-m6e4EezgsUzAxvrPRj2Zqe7OwwQ="
         },
         "data": {
-          "range": "bytes=22996-10257097",
-          "checksum": "sha256-6tawqDrWGoE8QX3r1iQAWUhjbvYkBDk9ziQOjYx9ZDY="
+          "range": "bytes=22998-10257172",
+          "checksum": "sha256-J/At7rPWAARtu4kY/N39Zh2zP9nHNWSFkxcH7dO/Wfo="
         },
-        "checksum": "Q1b8IDP3lqj7dFTlnPilwljJeduhg="
+        "checksum": "Q1m6e4EezgsUzAxvrPRj2Zqe7OwwQ="
       },
       {
         "name": "gnutar-rmt",
@@ -2138,22 +2138,22 @@
       },
       {
         "name": "sudo-rs",
-        "url": "https://packages.wolfi.dev/os/x86_64/sudo-rs-0.2.16-r0.apk",
-        "version": "0.2.16-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/sudo-rs-0.2.16-r1.apk",
+        "version": "0.2.16-r1",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-15107",
-          "checksum": "sha1-jmRdeSq3fcUZIAGnDGZ9OLWe+JU="
+          "range": "bytes=0-15144",
+          "checksum": "sha1-x4TEFjVO6G5IXMBV1tIS8NSzCTU="
         },
         "data": {
-          "range": "bytes=15108-745006",
-          "checksum": "sha256-+D/FnMv3hj2MJmov/3MizgjwWAJY3771R6J9/xI9qeg="
+          "range": "bytes=15145-741381",
+          "checksum": "sha256-fUtgyQEP4HVw4hZ5Aco4YhNuCuEf6jtSSagDxNC/EZE="
         },
-        "checksum": "Q1jmRdeSq3fcUZIAGnDGZ9OLWe+JU="
+        "checksum": "Q1x4TEFjVO6G5IXMBV1tIS8NSzCTU="
       },
       {
         "name": "tzdata",
@@ -3810,22 +3810,22 @@
       },
       {
         "name": "git",
-        "url": "https://packages.wolfi.dev/os/aarch64/git-2.98.0-r0.apk",
-        "version": "2.98.0-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/git-2.98.0-r1.apk",
+        "version": "2.98.0-r1",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-23027",
-          "checksum": "sha1-CUHt6+Xuk+SmIWl3dFoi0EgF7Vs="
+          "range": "bytes=0-23015",
+          "checksum": "sha1-JQWZurJhGmQ4TdA3mO4/uypCVh4="
         },
         "data": {
-          "range": "bytes=23028-9735089",
-          "checksum": "sha256-eEwdWxDGg+cDzsX3q5vfWWTIVtrbgN+DXrEUe6Hs5QY="
+          "range": "bytes=23016-9735083",
+          "checksum": "sha256-OOeqj6Ez5RCeVbY0kqqn3iXI9/omTNfibtZKQ94Z4D4="
         },
-        "checksum": "Q1CUHt6+Xuk+SmIWl3dFoi0EgF7Vs="
+        "checksum": "Q1JQWZurJhGmQ4TdA3mO4/uypCVh4="
       },
       {
         "name": "gnutar-rmt",
@@ -4342,22 +4342,22 @@
       },
       {
         "name": "sudo-rs",
-        "url": "https://packages.wolfi.dev/os/aarch64/sudo-rs-0.2.16-r0.apk",
-        "version": "0.2.16-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/sudo-rs-0.2.16-r1.apk",
+        "version": "0.2.16-r1",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-15133",
-          "checksum": "sha1-KS0k6uBKDCkWGvLoQu7Y5z/MTKI="
+          "range": "bytes=0-15171",
+          "checksum": "sha1-v4hVPFuLfDUewCzsxEvZ8LP3bHc="
         },
         "data": {
-          "range": "bytes=15134-709292",
-          "checksum": "sha256-dBaSzJYpjj9Nx8+w+uERbmCMVR/0khbA3kYzohY1+S0="
+          "range": "bytes=15172-704774",
+          "checksum": "sha256-VZCz3/6niZlIuAyQ9VcZdNnIgX54kb3Jy95PkPGfoaU="
         },
-        "checksum": "Q1KS0k6uBKDCkWGvLoQu7Y5z/MTKI="
+        "checksum": "Q1v4hVPFuLfDUewCzsxEvZ8LP3bHc="
       },
       {
         "name": "tzdata",
