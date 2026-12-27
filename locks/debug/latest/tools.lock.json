@@ -1701,22 +1701,22 @@
       },
       {
         "name": "less",
-        "url": "https://packages.wolfi.dev/os/x86_64/less-716-r0.apk",
-        "version": "716-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/less-717-r0.apk",
+        "version": "717-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-17764",
-          "checksum": "sha1-rhBkoS/BeJO6VLbdydUrRF3KmGo="
+          "range": "bytes=0-17767",
+          "checksum": "sha1-dHM8eEcOozCzkv67KhS1HovZihE="
         },
         "data": {
-          "range": "bytes=17765-192294",
-          "checksum": "sha256-9lViK14JJHjTvg3wgNRuuRs3MWS3CahMjZtsgZ1vBHI="
+          "range": "bytes=17768-194461",
+          "checksum": "sha256-7gmq4uu5PwFj9+x/F5XVvROa3JotBFrzX04Ych9o8HY="
         },
-        "checksum": "Q1rhBkoS/BeJO6VLbdydUrRF3KmGo="
+        "checksum": "Q1dHM8eEcOozCzkv67KhS1HovZihE="
       },
       {
         "name": "liblsof0",
@@ -3943,22 +3943,22 @@
       },
       {
         "name": "less",
-        "url": "https://packages.wolfi.dev/os/aarch64/less-716-r0.apk",
-        "version": "716-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/less-717-r0.apk",
+        "version": "717-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-17791",
-          "checksum": "sha1-5rdoxWRXIrsVq4jXlPJtn7FBYjM="
+          "range": "bytes=0-17797",
+          "checksum": "sha1-LQIbXOe/GK+ShD4mWjaryVu8XAw="
         },
         "data": {
-          "range": "bytes=17792-189203",
-          "checksum": "sha256-0Zs+N+6Ug2BHTiKCKRKvRj+DVJVk6i2/GhzVwcVOza0="
+          "range": "bytes=17798-191319",
+          "checksum": "sha256-A08X7y012ogiHsbn91ts1uFiKfMUE5hpjdwV2NYEJ+g="
         },
-        "checksum": "Q15rdoxWRXIrsVq4jXlPJtn7FBYjM="
+        "checksum": "Q1LQIbXOe/GK+ShD4mWjaryVu8XAw="
       },
       {
         "name": "liblsof0",
