@@ -1602,22 +1602,22 @@
       },
       {
         "name": "fontconfig-config",
-        "url": "https://packages.wolfi.dev/os/x86_64/fontconfig-config-2.18.4-r0.apk",
-        "version": "2.18.4-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/fontconfig-config-2.19.0-r0.apk",
+        "version": "2.19.0-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18420",
-          "checksum": "sha1-riuIFX5eYDIu6kQGwV391wSvTLk="
+          "range": "bytes=0-19940",
+          "checksum": "sha1-H1PusSRvq9b6wIulkGb/OlagQxs="
         },
         "data": {
-          "range": "bytes=18421-47144",
-          "checksum": "sha256-IMgjmjFSKCIxuh/CbGYD3Py/lHAjgZlpao4gkJVpHWo="
+          "range": "bytes=19941-48348",
+          "checksum": "sha256-kyPgpd3pAqDbGYpymWUagMCNcM8/jBaIkxCsJlRyeIU="
         },
-        "checksum": "Q1riuIFX5eYDIu6kQGwV391wSvTLk="
+        "checksum": "Q1H1PusSRvq9b6wIulkGb/OlagQxs="
       },
       {
         "name": "libexpat1",
@@ -1640,22 +1640,22 @@
       },
       {
         "name": "libfontconfig1",
-        "url": "https://packages.wolfi.dev/os/x86_64/libfontconfig1-2.18.4-r0.apk",
-        "version": "2.18.4-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/libfontconfig1-2.19.0-r0.apk",
+        "version": "2.19.0-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18485",
-          "checksum": "sha1-uYbZAnzqyKGyIXjzdN5s+/bsKK0="
+          "range": "bytes=0-19995",
+          "checksum": "sha1-lnUpsIroIkG1b4PGLgQsBKF0/e8="
         },
         "data": {
-          "range": "bytes=18486-220937",
-          "checksum": "sha256-Ayb7kJhbmUS3e7C8fTeWYNY5d2WL7O6TjCJulEvjksY="
+          "range": "bytes=19996-230864",
+          "checksum": "sha256-aRKdvblI7ZLSaX2s53M4AuJjY6lXT7HPNf6lqPy5Pms="
         },
-        "checksum": "Q1uYbZAnzqyKGyIXjzdN5s+/bsKK0="
+        "checksum": "Q1lnUpsIroIkG1b4PGLgQsBKF0/e8="
       },
       {
         "name": "libsdl2",
@@ -3559,22 +3559,22 @@
       },
       {
         "name": "fontconfig-dev",
-        "url": "https://packages.wolfi.dev/os/x86_64/fontconfig-dev-2.18.4-r0.apk",
-        "version": "2.18.4-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/fontconfig-dev-2.19.0-r0.apk",
+        "version": "2.19.0-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18446",
-          "checksum": "sha1-KLRfttHvlpkxo/dhs9vg69cC04A="
+          "range": "bytes=0-19968",
+          "checksum": "sha1-I+zJHgDypkRMR6q1z0Etd64W3d0="
         },
         "data": {
-          "range": "bytes=18447-30291",
-          "checksum": "sha256-XirEi2DU15HWqOMDHLeTKUS9XK57qh07LqKbylQANc4="
+          "range": "bytes=19969-31834",
+          "checksum": "sha256-QGKcQcUS7C6JwKilTv9zEFWWKlQNcz08FC/d43PpeIU="
         },
-        "checksum": "Q1KLRfttHvlpkxo/dhs9vg69cC04A="
+        "checksum": "Q1I+zJHgDypkRMR6q1z0Etd64W3d0="
       },
       {
         "name": "mpdecimal",
@@ -5003,22 +5003,22 @@
       },
       {
         "name": "fontconfig",
-        "url": "https://packages.wolfi.dev/os/x86_64/fontconfig-2.18.4-r0.apk",
-        "version": "2.18.4-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/fontconfig-2.19.0-r0.apk",
+        "version": "2.19.0-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18586",
-          "checksum": "sha1-Bsw/M1oP7Sk6cMycB3nezlKi0bk="
+          "range": "bytes=0-20099",
+          "checksum": "sha1-85R7ItMrpkaOROcd55Nnl3D96Po="
         },
         "data": {
-          "range": "bytes=18587-49985",
-          "checksum": "sha256-MneeE8LhcNkXrkwhV08fhepTwNQosO9AVM3hqao4F4Y="
+          "range": "bytes=20100-53801",
+          "checksum": "sha256-bF8SBzf8kIExKfnjnfAPHYY88Ytd3dhS9XoZQl0VMtI="
         },
-        "checksum": "Q1Bsw/M1oP7Sk6cMycB3nezlKi0bk="
+        "checksum": "Q185R7ItMrpkaOROcd55Nnl3D96Po="
       },
       {
         "name": "git",
@@ -5820,22 +5820,22 @@
       },
       {
         "name": "rsync",
-        "url": "https://packages.wolfi.dev/os/x86_64/rsync-3.5.2-r2.apk",
-        "version": "3.5.2-r2",
+        "url": "https://packages.wolfi.dev/os/x86_64/rsync-3.5.3-r0.apk",
+        "version": "3.5.3-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-12948",
-          "checksum": "sha1-b+u0ULw32V91Qcpeqkg87riV2p4="
+          "range": "bytes=0-15807",
+          "checksum": "sha1-67aOoloxhDqci2WI2SfzwupH8F8="
         },
         "data": {
-          "range": "bytes=12949-391495",
-          "checksum": "sha256-2fkWt9Kgx8MYQqYf4VtfPAr1c9w9xeSYVI5pTtTkGEs="
+          "range": "bytes=15808-441703",
+          "checksum": "sha256-IKrsqpy5Yqj0xPReihkxVL528uYva0FicwtVHeOTNJs="
         },
-        "checksum": "Q1b+u0ULw32V91Qcpeqkg87riV2p4="
+        "checksum": "Q167aOoloxhDqci2WI2SfzwupH8F8="
       },
       {
         "name": "ttf-dejavu",
@@ -7473,22 +7473,22 @@
       },
       {
         "name": "fontconfig-config",
-        "url": "https://packages.wolfi.dev/os/aarch64/fontconfig-config-2.18.4-r0.apk",
-        "version": "2.18.4-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/fontconfig-config-2.19.0-r0.apk",
+        "version": "2.19.0-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18460",
-          "checksum": "sha1-NajuLgdxscd1yd0uI4SIZB5IY1k="
+          "range": "bytes=0-19966",
+          "checksum": "sha1-NNN3hX1r9G7gUKsJg9YPR8gzhcc="
         },
         "data": {
-          "range": "bytes=18461-47186",
-          "checksum": "sha256-ufdrJkiFzDucTW+pulb6MFL71xVj7gd3XX2cxg086T8="
+          "range": "bytes=19967-48371",
+          "checksum": "sha256-m987dzNOu7vr47Wvy0zY/pd59b8bwcy0O5ckP+acY1Q="
         },
-        "checksum": "Q1NajuLgdxscd1yd0uI4SIZB5IY1k="
+        "checksum": "Q1NNN3hX1r9G7gUKsJg9YPR8gzhcc="
       },
       {
         "name": "libexpat1",
@@ -7511,22 +7511,22 @@
       },
       {
         "name": "libfontconfig1",
-        "url": "https://packages.wolfi.dev/os/aarch64/libfontconfig1-2.18.4-r0.apk",
-        "version": "2.18.4-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/libfontconfig1-2.19.0-r0.apk",
+        "version": "2.19.0-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18527",
-          "checksum": "sha1-lDS0JSwmJkOYY52KT0HKGOeQ2F8="
+          "range": "bytes=0-20037",
+          "checksum": "sha1-/sB6REDEOGJNars0pC9ijxOLnrw="
         },
         "data": {
-          "range": "bytes=18528-217563",
-          "checksum": "sha256-ewOUKt9+dQ/SDLVRYleDmjJ5RiUM3iWDY6PkH4Aso6w="
+          "range": "bytes=20038-226093",
+          "checksum": "sha256-bYaODz2f5d+m+UwjfDj7WfTluvmI3ljMZW8QEHXVH7M="
         },
-        "checksum": "Q1lDS0JSwmJkOYY52KT0HKGOeQ2F8="
+        "checksum": "Q1/sB6REDEOGJNars0pC9ijxOLnrw="
       },
       {
         "name": "libsdl2",
@@ -9430,22 +9430,22 @@
       },
       {
         "name": "fontconfig-dev",
-        "url": "https://packages.wolfi.dev/os/aarch64/fontconfig-dev-2.18.4-r0.apk",
-        "version": "2.18.4-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/fontconfig-dev-2.19.0-r0.apk",
+        "version": "2.19.0-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18486",
-          "checksum": "sha1-dt9RCQ7Qed67iM6ozsHiylG3XmU="
+          "range": "bytes=0-19995",
+          "checksum": "sha1-74a6mEUxC1Ne899sCkcuNpNqgtQ="
         },
         "data": {
-          "range": "bytes=18487-30328",
-          "checksum": "sha256-Gn4S4Aj23//Dqlw9Xqgg3EL8/0RrLztNrKV4WqgCCuM="
+          "range": "bytes=19996-31862",
+          "checksum": "sha256-Nu3l04e+9wASAMecWLE+B74F79OouRf1YKLEdCUF60A="
         },
-        "checksum": "Q1dt9RCQ7Qed67iM6ozsHiylG3XmU="
+        "checksum": "Q174a6mEUxC1Ne899sCkcuNpNqgtQ="
       },
       {
         "name": "mpdecimal",
@@ -10874,22 +10874,22 @@
       },
       {
         "name": "fontconfig",
-        "url": "https://packages.wolfi.dev/os/aarch64/fontconfig-2.18.4-r0.apk",
-        "version": "2.18.4-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/fontconfig-2.19.0-r0.apk",
+        "version": "2.19.0-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18616",
-          "checksum": "sha1-O964oKAfi+cZcw03P8k09+NEcP4="
+          "range": "bytes=0-20130",
+          "checksum": "sha1-/ciCMvXdK9y9ENi6y0dGnswJ1EQ="
         },
         "data": {
-          "range": "bytes=18617-71097",
-          "checksum": "sha256-oH6lA1+eOQx3WIq5ULKPLcdxMwZs4tVIGvNXc0yWT0Q="
+          "range": "bytes=20131-77350",
+          "checksum": "sha256-+GI6rI4+9Cku9p9pdzRl3XVpL8VSD2z7+tFH++tZISo="
         },
-        "checksum": "Q1O964oKAfi+cZcw03P8k09+NEcP4="
+        "checksum": "Q1/ciCMvXdK9y9ENi6y0dGnswJ1EQ="
       },
       {
         "name": "git",
@@ -11672,22 +11672,22 @@
       },
       {
         "name": "rsync",
-        "url": "https://packages.wolfi.dev/os/aarch64/rsync-3.5.2-r2.apk",
-        "version": "3.5.2-r2",
+        "url": "https://packages.wolfi.dev/os/aarch64/rsync-3.5.3-r0.apk",
+        "version": "3.5.3-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-12979",
-          "checksum": "sha1-ARV2DsLL9Hq/RQfFCVWpnpPxLIU="
+          "range": "bytes=0-15840",
+          "checksum": "sha1-X7RS78IKuUdYL3raqBRvGXX+lqI="
         },
         "data": {
-          "range": "bytes=12980-375624",
-          "checksum": "sha256-7ZQcVXz/q9EIBuFee/NoIO4r7wO05CHw6Gcrwe+cWzk="
+          "range": "bytes=15841-425190",
+          "checksum": "sha256-vn3ZVJ3AdtrWa02WOD+gv0PGJllp8iFQYtNaVoqx4sI="
         },
-        "checksum": "Q1ARV2DsLL9Hq/RQfFCVWpnpPxLIU="
+        "checksum": "Q1X7RS78IKuUdYL3raqBRvGXX+lqI="
       },
       {
         "name": "ttf-dejavu",

@@ -447,22 +447,22 @@
       },
       {
         "name": "openssh-client",
-        "url": "https://packages.wolfi.dev/os/x86_64/openssh-client-10.6_p2-r0.apk",
-        "version": "10.6_p2-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/openssh-client-10.7_p2-r0.apk",
+        "version": "10.7_p2-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16711",
-          "checksum": "sha1-Bhy0aoCeV9uUS7p1SuCleVdSDzk="
+          "range": "bytes=0-20243",
+          "checksum": "sha1-YTPX+dFwTxaZ6Mbl9l6TbI6fYE0="
         },
         "data": {
-          "range": "bytes=16712-1245599",
-          "checksum": "sha256-YbYX4rVcAIOMXwb88I+TKiN13sRRgTMuT2KLN5rooyE="
+          "range": "bytes=20244-1341441",
+          "checksum": "sha256-ZeQChhGcGDjSvAS3Tx/Ise29iu48LraC4MfWOWlQwrQ="
         },
-        "checksum": "Q1Bhy0aoCeV9uUS7p1SuCleVdSDzk="
+        "checksum": "Q1YTPX+dFwTxaZ6Mbl9l6TbI6fYE0="
       },
       {
         "name": "PQC-RFC-10024",
@@ -1226,22 +1226,22 @@
       },
       {
         "name": "openssh-client",
-        "url": "https://packages.wolfi.dev/os/aarch64/openssh-client-10.6_p2-r0.apk",
-        "version": "10.6_p2-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/openssh-client-10.7_p2-r0.apk",
+        "version": "10.7_p2-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-16750",
-          "checksum": "sha1-+hFSIzQCQh6mEoLE2NUvuI6xwIk="
+          "range": "bytes=0-20273",
+          "checksum": "sha1-eNEUWpjzi6Rdxtd/tSVQuFd0B4E="
         },
         "data": {
-          "range": "bytes=16751-1196263",
-          "checksum": "sha256-ExjnUwp33gCxX2/Jl8sZW7scMd77maZWXZe00fu07b8="
+          "range": "bytes=20274-1278052",
+          "checksum": "sha256-TqkJVYtp34FTZUTAYVIFKngOZqc7AZnvy7XihUsmJ7Y="
         },
-        "checksum": "Q1+hFSIzQCQh6mEoLE2NUvuI6xwIk="
+        "checksum": "Q1eNEUWpjzi6Rdxtd/tSVQuFd0B4E="
       },
       {
         "name": "PQC-RFC-10024",

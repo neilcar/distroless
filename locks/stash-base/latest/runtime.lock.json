@@ -614,22 +614,22 @@
       },
       {
         "name": "fontconfig-config",
-        "url": "https://packages.wolfi.dev/os/x86_64/fontconfig-config-2.18.4-r0.apk",
-        "version": "2.18.4-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/fontconfig-config-2.19.0-r0.apk",
+        "version": "2.19.0-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18420",
-          "checksum": "sha1-riuIFX5eYDIu6kQGwV391wSvTLk="
+          "range": "bytes=0-19940",
+          "checksum": "sha1-H1PusSRvq9b6wIulkGb/OlagQxs="
         },
         "data": {
-          "range": "bytes=18421-47144",
-          "checksum": "sha256-IMgjmjFSKCIxuh/CbGYD3Py/lHAjgZlpao4gkJVpHWo="
+          "range": "bytes=19941-48348",
+          "checksum": "sha256-kyPgpd3pAqDbGYpymWUagMCNcM8/jBaIkxCsJlRyeIU="
         },
-        "checksum": "Q1riuIFX5eYDIu6kQGwV391wSvTLk="
+        "checksum": "Q1H1PusSRvq9b6wIulkGb/OlagQxs="
       },
       {
         "name": "libexpat1",
@@ -652,22 +652,22 @@
       },
       {
         "name": "libfontconfig1",
-        "url": "https://packages.wolfi.dev/os/x86_64/libfontconfig1-2.18.4-r0.apk",
-        "version": "2.18.4-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/libfontconfig1-2.19.0-r0.apk",
+        "version": "2.19.0-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18485",
-          "checksum": "sha1-uYbZAnzqyKGyIXjzdN5s+/bsKK0="
+          "range": "bytes=0-19995",
+          "checksum": "sha1-lnUpsIroIkG1b4PGLgQsBKF0/e8="
         },
         "data": {
-          "range": "bytes=18486-220937",
-          "checksum": "sha256-Ayb7kJhbmUS3e7C8fTeWYNY5d2WL7O6TjCJulEvjksY="
+          "range": "bytes=19996-230864",
+          "checksum": "sha256-aRKdvblI7ZLSaX2s53M4AuJjY6lXT7HPNf6lqPy5Pms="
         },
-        "checksum": "Q1uYbZAnzqyKGyIXjzdN5s+/bsKK0="
+        "checksum": "Q1lnUpsIroIkG1b4PGLgQsBKF0/e8="
       },
       {
         "name": "cairo",
@@ -2704,22 +2704,22 @@
       },
       {
         "name": "py3.12-regex",
-        "url": "https://packages.wolfi.dev/os/x86_64/py3.12-regex-2026.12.29-r0.apk",
-        "version": "2026.12.29-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/py3.12-regex-2026.12.31-r0.apk",
+        "version": "2026.12.31-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-17826",
-          "checksum": "sha1-5pymBiSHI/RQNbxI2utEn97MNiM="
+          "range": "bytes=0-17791",
+          "checksum": "sha1-0D0A1B1qI1eaoHYId+VTM9rK/n4="
         },
         "data": {
-          "range": "bytes=17827-603985",
-          "checksum": "sha256-IT3aa8rpZlB0kuzAfh3R1z48bvhbWPzyGbV4r6fh0hs="
+          "range": "bytes=17792-605935",
+          "checksum": "sha256-ukrE/6AZ1kUVy4e0A1RAuv6i1AuSeplsV1UxXiOd6wg="
         },
-        "checksum": "Q15pymBiSHI/RQNbxI2utEn97MNiM="
+        "checksum": "Q10D0A1B1qI1eaoHYId+VTM9rK/n4="
       },
       {
         "name": "py3.12-urllib3",
@@ -3464,22 +3464,22 @@
       },
       {
         "name": "fontconfig-config",
-        "url": "https://packages.wolfi.dev/os/aarch64/fontconfig-config-2.18.4-r0.apk",
-        "version": "2.18.4-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/fontconfig-config-2.19.0-r0.apk",
+        "version": "2.19.0-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18460",
-          "checksum": "sha1-NajuLgdxscd1yd0uI4SIZB5IY1k="
+          "range": "bytes=0-19966",
+          "checksum": "sha1-NNN3hX1r9G7gUKsJg9YPR8gzhcc="
         },
         "data": {
-          "range": "bytes=18461-47186",
-          "checksum": "sha256-ufdrJkiFzDucTW+pulb6MFL71xVj7gd3XX2cxg086T8="
+          "range": "bytes=19967-48371",
+          "checksum": "sha256-m987dzNOu7vr47Wvy0zY/pd59b8bwcy0O5ckP+acY1Q="
         },
-        "checksum": "Q1NajuLgdxscd1yd0uI4SIZB5IY1k="
+        "checksum": "Q1NNN3hX1r9G7gUKsJg9YPR8gzhcc="
       },
       {
         "name": "libexpat1",
@@ -3502,22 +3502,22 @@
       },
       {
         "name": "libfontconfig1",
-        "url": "https://packages.wolfi.dev/os/aarch64/libfontconfig1-2.18.4-r0.apk",
-        "version": "2.18.4-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/libfontconfig1-2.19.0-r0.apk",
+        "version": "2.19.0-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-18527",
-          "checksum": "sha1-lDS0JSwmJkOYY52KT0HKGOeQ2F8="
+          "range": "bytes=0-20037",
+          "checksum": "sha1-/sB6REDEOGJNars0pC9ijxOLnrw="
         },
         "data": {
-          "range": "bytes=18528-217563",
-          "checksum": "sha256-ewOUKt9+dQ/SDLVRYleDmjJ5RiUM3iWDY6PkH4Aso6w="
+          "range": "bytes=20038-226093",
+          "checksum": "sha256-bYaODz2f5d+m+UwjfDj7WfTluvmI3ljMZW8QEHXVH7M="
         },
-        "checksum": "Q1lDS0JSwmJkOYY52KT0HKGOeQ2F8="
+        "checksum": "Q1/sB6REDEOGJNars0pC9ijxOLnrw="
       },
       {
         "name": "cairo",
@@ -5554,22 +5554,22 @@
       },
       {
         "name": "py3.12-regex",
-        "url": "https://packages.wolfi.dev/os/aarch64/py3.12-regex-2026.12.29-r0.apk",
-        "version": "2026.12.29-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/py3.12-regex-2026.12.31-r0.apk",
+        "version": "2026.12.31-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-17876",
-          "checksum": "sha1-Z0qJpO4xM3+UQC1AUA/k6AU8BAU="
+          "range": "bytes=0-17834",
+          "checksum": "sha1-86oUsl5dhEFpTY221Scs3kKCEPY="
         },
         "data": {
-          "range": "bytes=17877-597152",
-          "checksum": "sha256-9MaZO0NoSh8AdYnFsHoymggPiom8R4UMoWgV8GJjbuE="
+          "range": "bytes=17835-598300",
+          "checksum": "sha256-XegIhdY0Io7Axc5u2fQv3iMy10PuJRHUCcCYHVKd130="
         },
-        "checksum": "Q1Z0qJpO4xM3+UQC1AUA/k6AU8BAU="
+        "checksum": "Q186oUsl5dhEFpTY221Scs3kKCEPY="
       },
       {
         "name": "py3.12-urllib3",
