@@ -112,7 +112,7 @@
       "image": "cc",
       "name": "latest",
       "package": "libgcc",
-      "version": "16.2.0-r5"
+      "version": "16.2.0-r6"
     },
     {
       "image": "flaresolverr-base",
