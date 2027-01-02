@@ -1,0 +1,11 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Shared neilcar rules (automerge after CI): the workflows' actions and the Python tooling in uv.lock.",
+  "extends": [
+    "github>neilcar/renovate-config"
+  ],
+  "enabledManagers": [
+    "github-actions",
+    "pep621"
+  ]
+}
