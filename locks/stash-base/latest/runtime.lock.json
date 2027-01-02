@@ -2704,22 +2704,22 @@
       },
       {
         "name": "py3.12-regex",
-        "url": "https://packages.wolfi.dev/os/x86_64/py3.12-regex-2026.12.32-r0.apk",
-        "version": "2026.12.32-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/py3.12-regex-2027.1.1-r0.apk",
+        "version": "2027.1.1-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-17837",
-          "checksum": "sha1-o2EUn7rmLB8JeKNSZ/53kGY+CLc="
+          "range": "bytes=0-17830",
+          "checksum": "sha1-3bySa3S6VBA2zuPtqYDZY8qz/dM="
         },
         "data": {
-          "range": "bytes=17838-606334",
-          "checksum": "sha256-ax+6w6fwxldVXsSDAW+6bY4aOMhFCEZGYlS2KkgLvZE="
+          "range": "bytes=17831-606816",
+          "checksum": "sha256-oczPK/beyEv9k9EeQianw/6JGo0DEPOoVXaps064dYw="
         },
-        "checksum": "Q1o2EUn7rmLB8JeKNSZ/53kGY+CLc="
+        "checksum": "Q13bySa3S6VBA2zuPtqYDZY8qz/dM="
       },
       {
         "name": "py3.12-urllib3",
@@ -5554,22 +5554,22 @@
       },
       {
         "name": "py3.12-regex",
-        "url": "https://packages.wolfi.dev/os/aarch64/py3.12-regex-2026.12.32-r0.apk",
-        "version": "2026.12.32-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/py3.12-regex-2027.1.1-r0.apk",
+        "version": "2027.1.1-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-17878",
-          "checksum": "sha1-bW12oemzk1+XaeRwVKpzrBXAoaE="
+          "range": "bytes=0-17871",
+          "checksum": "sha1-fAJXVOqcleomKSBPt10CI4YNsHI="
         },
         "data": {
-          "range": "bytes=17879-598343",
-          "checksum": "sha256-bMZW/K3+v868CwGtCDNBxtjkctr58Ikf0D/+pew/JQw="
+          "range": "bytes=17872-599959",
+          "checksum": "sha256-800bxSiH236uFBv5i2wAymPLe+UJFx1gXkKuqHJC17U="
         },
-        "checksum": "Q1bW12oemzk1+XaeRwVKpzrBXAoaE="
+        "checksum": "Q1fAJXVOqcleomKSBPt10CI4YNsHI="
       },
       {
         "name": "py3.12-urllib3",

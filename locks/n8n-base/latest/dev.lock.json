@@ -3521,22 +3521,22 @@
       },
       {
         "name": "npm-12",
-        "url": "https://packages.wolfi.dev/os/x86_64/npm-12-12.2.3-r6.apk",
-        "version": "12.2.3-r6",
+        "url": "https://packages.wolfi.dev/os/x86_64/npm-12-12.2.3-r7.apk",
+        "version": "12.2.3-r7",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-22864",
-          "checksum": "sha1-dWinDCFOeuJwTH7mFcMvL1WkjU4="
+          "range": "bytes=0-22859",
+          "checksum": "sha1-MwGqjj7Z4T7e9Vb5yD6jr4uqgnA="
         },
         "data": {
-          "range": "bytes=22865-2045693",
-          "checksum": "sha256-25IIJQPLsR5hNTZhpx3bHoTxQKu9qzMu6lZ6LmVo98o="
+          "range": "bytes=22860-2048833",
+          "checksum": "sha256-ye/b+XfedqeB9rzdFu/fSLPts5GZyYhN4v1TE6jfFRo="
         },
-        "checksum": "Q1dWinDCFOeuJwTH7mFcMvL1WkjU4="
+        "checksum": "Q1MwGqjj7Z4T7e9Vb5yD6jr4uqgnA="
       },
       {
         "name": "mpdecimal",
@@ -7150,22 +7150,22 @@
       },
       {
         "name": "npm-12",
-        "url": "https://packages.wolfi.dev/os/aarch64/npm-12-12.2.3-r6.apk",
-        "version": "12.2.3-r6",
+        "url": "https://packages.wolfi.dev/os/aarch64/npm-12-12.2.3-r7.apk",
+        "version": "12.2.3-r7",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-22890",
-          "checksum": "sha1-/3kbCRMYig62OzXA2sJA6h6gLfk="
+          "range": "bytes=0-22893",
+          "checksum": "sha1-5KL0Wd9HhU328EORL6JE0mx91L4="
         },
         "data": {
-          "range": "bytes=22891-2045713",
-          "checksum": "sha256-wnmsxfDngNcmi4HDbQNWl/kifmetVYeRCa3K1lIQtwo="
+          "range": "bytes=22894-2048866",
+          "checksum": "sha256-nkdrr7mUyBRZbLw0RnXCkku56KqIRlN0fwhal3WgVv8="
         },
-        "checksum": "Q1/3kbCRMYig62OzXA2sJA6h6gLfk="
+        "checksum": "Q15KL0Wd9HhU328EORL6JE0mx91L4="
       },
       {
         "name": "mpdecimal",
